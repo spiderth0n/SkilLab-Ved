@@ -1,6 +1,6 @@
 # Inference Engines
 
-Friday supports several inference backends.
+Ved supports several inference backends.
 
 ## Ollama
 

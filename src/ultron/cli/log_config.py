@@ -1,4 +1,4 @@
-"""Global logging configuration for the Friday CLI."""
+"""Global logging configuration for the Ved CLI."""
 
 from __future__ import annotations
 

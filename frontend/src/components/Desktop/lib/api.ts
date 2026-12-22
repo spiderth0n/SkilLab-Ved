@@ -1,4 +1,4 @@
-// Desktop API helpers — thin wrappers around the Friday REST API.
+// Desktop API helpers — thin wrappers around the Ved REST API.
 // All functions accept an explicit apiUrl so the desktop can be pointed at any server.
 
 // ---------------------------------------------------------------------------

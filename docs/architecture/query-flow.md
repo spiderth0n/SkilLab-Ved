@@ -1,6 +1,6 @@
 # Query Flow
 
-This page traces the end-to-end journey of a user query through the Friday system, from the moment it enters the CLI or SDK to the final response and telemetry recording.
+This page traces the end-to-end journey of a user query through the Ved system, from the moment it enters the CLI or SDK to the final response and telemetry recording.
 
 ---
 
@@ -70,7 +70,7 @@ sequenceDiagram
 
 ## Direct Mode vs Agent Mode
 
-Friday supports two query processing paths, selected by the `--agent` CLI flag or the `agent` parameter in the SDK.
+Ved supports two query processing paths, selected by the `--agent` CLI flag or the `agent` parameter in the SDK.
 
 The CLI and SDK have different defaults:
 
@@ -299,7 +299,7 @@ TRACE_COMPLETE      {trace: Trace(...)}
 
 ## SDK Query Flow
 
-The `Friday` class in `sdk.py` provides the same query flow through a Python API:
+The `Ved` class in `sdk.py` provides the same query flow through a Python API:
 
 ```python
 from ultron import Ultron

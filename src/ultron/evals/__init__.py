@@ -1,1 +1,1 @@
-"""Friday Evaluation Framework."""
+"""Ved Evaluation Framework."""

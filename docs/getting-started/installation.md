@@ -1,13 +1,13 @@
 ---
 title: Installation
-description: Get Friday running — browser app, desktop app, CLI, or Python SDK
+description: Get Ved running — browser app, desktop app, CLI, or Python SDK
 search:
   boost: 3
 ---
 
 # Installation
 
-Friday runs entirely on your hardware. Choose the interface that fits your workflow.
+Ved runs entirely on your hardware. Choose the interface that fits your workflow.
 
 !!! tip "PC Voice Assistant & Agent-Driven Setup"
     For an official non-interactive setup path for the PC voice assistant, HUD, and local/OmniRoute inference, see [PC Voice Assistant & Agent Setup](voice-assistant.md).
@@ -80,7 +80,7 @@ Then open [http://localhost:5173](http://localhost:5173).
 
 ## Desktop App
 
-The desktop app is a native window for the Friday chat UI. All inference and backend
+The desktop app is a native window for the Ved chat UI. All inference and backend
 processing happens on your local machine — the app connects to the backend you start locally.
 
 ### Setup
@@ -97,19 +97,19 @@ cd OpenUltron
 
 | Platform | Download |
 |----------|----------|
-| macOS (Universal) | [:material-download: **Friday.dmg**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_universal.dmg) |
-| Windows (x64) | [:material-download: **Friday-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x64-setup.exe) |
-| Windows (ARM64) | [:material-download: **Friday-arm64-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_arm64-setup.exe) |
-| Linux (DEB) | [:material-download: **Friday.deb**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.deb) |
-| Linux (RPM) | [:material-download: **Friday.rpm**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x86_64.rpm) |
-| Linux (AppImage) | [:material-download: **Friday.AppImage**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.AppImage) |
+| macOS (Universal) | [:material-download: **Ved.dmg**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_universal.dmg) |
+| Windows (x64) | [:material-download: **Ved-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x64-setup.exe) |
+| Windows (ARM64) | [:material-download: **Ved-arm64-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_arm64-setup.exe) |
+| Linux (DEB) | [:material-download: **Ved.deb**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.deb) |
+| Linux (RPM) | [:material-download: **Ved.rpm**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x86_64.rpm) |
+| Linux (AppImage) | [:material-download: **Ved.AppImage**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.AppImage) |
 
 The app connects to `http://localhost:8000` automatically.
 
 !!! warning "macOS: \"app is damaged\""
     If macOS says the app is damaged, clear the Gatekeeper quarantine flag:
     ```bash
-    xattr -cr /Applications/Friday.app
+    xattr -cr /Applications/Ved.app
     ```
     This is normal for open-source apps distributed outside the App Store.
 
@@ -131,7 +131,7 @@ The built installer will be in `frontend/src-tauri/target/release/bundle/`.
 
 ## CLI
 
-The command-line interface is the fastest way to interact with Friday
+The command-line interface is the fastest way to interact with Ved
 programmatically. Every feature is accessible from the terminal.
 
 ### Install
@@ -176,7 +176,7 @@ ultron chat
 
 ## Python SDK
 
-For programmatic access, the `Friday` class provides a high-level sync API.
+For programmatic access, the `Ved` class provides a high-level sync API.
 
 ### Install
 
@@ -240,7 +240,7 @@ See the [Python SDK guide](../user-guide/python-sdk.md) for the full API referen
 
 ## Hardware
 
-Friday has no special hardware requirements of its own — the CLI, server, and
+Ved has no special hardware requirements of its own — the CLI, server, and
 SDK run anywhere the software [Requirements](#requirements) below are met.
 `ultron init` detects your CPU, RAM, and GPU, then recommends an inference engine
 and local model for the generated config. You can choose a different engine during
@@ -320,7 +320,7 @@ Memory is the real floor. With 4 GB of RAM or less and no GPU, usable memory
 is zero or less and no local model is recommended.
 
 !!! tip "Low-memory and headless machines"
-    You do not need a local model at all. Point Friday at a hosted API with the
+    You do not need a local model at all. Point Ved at a hosted API with the
     [cloud quick-path](install.md#cloud-quick-path) and the hardware tiers above
     stop applying.
 
@@ -356,7 +356,7 @@ environment and whichever inference engine you install.
 
 ## Optional Extras
 
-Friday uses optional extras to keep the base installation lightweight.
+Ved uses optional extras to keep the base installation lightweight.
 
 ### Inference Backends
 
@@ -366,7 +366,7 @@ Friday uses optional extras to keep the base installation lightweight.
 | `inference-google` | `uv sync --extra inference-google` | Google Gemini API |
 
 !!! note "Ollama, vLLM, and llama.cpp are HTTP-based"
-    These engines have no additional Python dependencies — Friday communicates over HTTP. You still need the engine software running on your machine.
+    These engines have no additional Python dependencies — Ved communicates over HTTP. You still need the engine software running on your machine.
 
 ### Memory Backends
 
@@ -396,7 +396,7 @@ uv sync --extra desktop --extra memory-faiss --extra inference-cloud
 
 ## Setting Up an Inference Backend
 
-Friday requires at least one inference backend. Choose the one that matches your hardware.
+Ved requires at least one inference backend. Choose the one that matches your hardware.
 
 ### Ollama (Recommended)
 

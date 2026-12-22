@@ -1,4 +1,4 @@
-"""MCP (Model Context Protocol) layer for Friday."""
+"""MCP (Model Context Protocol) layer for Ved."""
 
 from ultron.mcp.client import MCPClient
 from ultron.mcp.protocol import MCPError, MCPNotification, MCPRequest, MCPResponse

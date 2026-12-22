@@ -1,4 +1,4 @@
-"""Canonical data types shared across all Friday primitives."""
+"""Canonical data types shared across all Ved primitives."""
 
 from __future__ import annotations
 

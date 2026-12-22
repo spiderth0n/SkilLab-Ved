@@ -5,11 +5,11 @@ description: Run autonomous agents on cron schedules for recurring personal task
 
 # Scheduled Personal Ops
 
-This tutorial walks through `examples/scheduled_ops/` — three scripts that run autonomous agents on cron-like schedules to handle recurring personal tasks. Together they demonstrate how to combine the `Friday` SDK, the scheduler CLI, and the Python `TaskScheduler` API to build a personal operations layer that runs in the background.
+This tutorial walks through `examples/scheduled_ops/` — three scripts that run autonomous agents on cron-like schedules to handle recurring personal tasks. Together they demonstrate how to combine the `Ved` SDK, the scheduler CLI, and the Python `TaskScheduler` API to build a personal operations layer that runs in the background.
 
 !!! tip "Prerequisites"
     - Python 3.10 or later
-    - Friday installed: `uv sync --extra dev` from the repository root
+    - Ved installed: `uv sync --extra dev` from the repository root
     - An inference engine running (Ollama with `qwen3:8b` pulled, or a cloud API key)
     - For full cron expression support, install `croniter`: `uv add croniter`
 
@@ -21,7 +21,7 @@ This tutorial walks through `examples/scheduled_ops/` — three scripts that run
 | `code_review.py` | `native_react` | `git_log`, `git_diff`, `file_read`, `think` | Monday 8:00 AM | Review the past week of commits in a repository |
 | `gym_scheduler.py` | `orchestrator` | `web_search`, `think` | MWF 6:00 AM | Check gym hours and class availability |
 
-Each script follows the same SDK pattern: create a `Friday` instance, call `j.ask()` with an agent and tools, print the result, and close the instance. The schedule is managed externally by the Friday scheduler daemon.
+Each script follows the same SDK pattern: create a `Ved` instance, call `j.ask()` with an agent and tools, print the result, and close the instance. The schedule is managed externally by the Ved scheduler daemon.
 
 ## Quick Start: Run Scripts Manually
 
@@ -78,7 +78,7 @@ ultron scheduler create "Run daily news digest" \
 ultron scheduler create "Run weekly code review" \
     --type cron --value "0 8 * * 1"
 
-# Gym check on Monday, Wednesday, Friday at 6 AM
+# Gym check on Monday, Wednesday, Ved at 6 AM
 ultron scheduler create "Check gym schedule" \
     --type cron --value "0 6 * * 1,3,5"
 ```
@@ -96,7 +96,7 @@ ultron scheduler list
 ```
 
 !!! note "Cron expression syntax"
-    Friday uses standard five-field cron syntax: `minute hour day-of-month month day-of-week`. Install `croniter` (`uv add croniter`) for full expression support including ranges and step values. Without it, basic `hour:minute` patterns still work.
+    Ved uses standard five-field cron syntax: `minute hour day-of-month month day-of-week`. Install `croniter` (`uv add croniter`) for full expression support including ranges and step values. Without it, basic `hour:minute` patterns still work.
 
 ## Configure Schedules with TOML
 

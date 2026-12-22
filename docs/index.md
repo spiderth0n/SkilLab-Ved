@@ -1,5 +1,5 @@
 ---
-title: Friday
+title: Ved
 description: Personal AI, On Personal Devices
 search:
   boost: 2
@@ -10,7 +10,7 @@ hide:
 # Personal AI, On Personal Devices
 
 <p class="hero-tagline">
-Friday is a research framework for composable, on-device AI systems.
+Ved is a research framework for composable, on-device AI systems.
 Build personal AI that runs on your hardware. Cloud APIs are optional.
 </p>
 
@@ -28,11 +28,11 @@ Build personal AI that runs on your hardware. Cloud APIs are optional.
 
 ---
 
-## Why Friday?
+## Why Ved?
 
 Personal AI agents are exploding in popularity, but nearly all of them still route intelligence through cloud APIs. Your "personal" AI continues to depend on someone else's server. At the same time, our [Intelligence Per Watt](https://www.intelligence-per-watt.ai/) research showed that local language models already handle 88.7% of single-turn chat and reasoning queries, with intelligence efficiency improving 5.3× from 2023 to 2025. The models and hardware are increasingly ready. What has been missing is the software stack to make local-first personal AI practical.
 
-Friday is that stack. It is a framework for local-first personal AI, built around three core ideas: shared primitives for building on-device agents; evaluations that treat energy, FLOPs, latency, and dollar cost as first-class constraints alongside accuracy; and a learning loop that improves models using local trace data. The goal is simple: make it possible to build personal AI agents that run locally by default, calling the cloud only when truly necessary. Friday aims to be both a research platform and a production foundation for local AI, in the spirit of PyTorch.
+Ved is that stack. It is a framework for local-first personal AI, built around three core ideas: shared primitives for building on-device agents; evaluations that treat energy, FLOPs, latency, and dollar cost as first-class constraints alongside accuracy; and a learning loop that improves models using local trace data. The goal is simple: make it possible to build personal AI agents that run locally by default, calling the cloud only when truly necessary. Ved aims to be both a research platform and a production foundation for local AI, in the spirit of PyTorch.
 
 ---
 
@@ -55,7 +55,7 @@ Friday is that stack. It is a framework for local-first personal AI, built aroun
 
 === "Desktop App"
 
-    The desktop app is a native window for the Friday UI.
+    The desktop app is a native window for the Ved UI.
     The backend (Ollama + inference) runs on your machine — start it first, then open the app.
 
     **Step 1.** Start the backend:
@@ -76,7 +76,7 @@ Friday is that stack. It is a framework for local-first personal AI, built aroun
 
     !!! warning "macOS first launch"
 
-        Run `xattr -cr /Applications/Friday.app` if the app shows as "damaged".
+        Run `xattr -cr /Applications/Ved.app` if the app shows as "damaged".
 
 === "Python SDK"
 
@@ -117,9 +117,9 @@ Friday is that stack. It is a framework for local-first personal AI, built aroun
 
 ## Five Primitives for Personal AI
 
-Friday is built around five composable layers. Each has a clean interface and can be swapped independently.
+Ved is built around five composable layers. Each has a clean interface and can be swapped independently.
 
-1. **Intelligence** — Pick a model, or let Friday pick one for your hardware. Manages the full catalog of local models across providers.
+1. **Intelligence** — Pick a model, or let Ved pick one for your hardware. Manages the full catalog of local models across providers.
 2. **Engine** — The inference runtime: [Ollama](https://ollama.com), [vLLM](https://github.com/vllm-project/vllm), [SGLang](https://github.com/sgl-project/sglang), [llama.cpp](https://github.com/ggerganov/llama.cpp), cloud APIs, and more. Auto-detects your hardware and recommends the best fit.
 3. **Agents** — Multi-step reasoning with tool use. Eight built-in agent types from simple chat to orchestrated workflows.
 4. **Tools & Memory** — Web search, calculator, file I/O, code interpreter, retrieval, persistent local state, and any external MCP server.
@@ -179,7 +179,7 @@ Friday is built around five composable layers. Each has a clean interface and ca
 
     ---
 
-    Install Friday, configure your first engine, and run your first query.
+    Install Ved, configure your first engine, and run your first query.
 
 -   **[User Guide](user-guide/cli.md)**
 

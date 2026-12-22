@@ -126,10 +126,10 @@ and Calendar all stay locked, and no config key will change that.
 Grant Full Disk Access to whichever process hosts the backend. Child processes
 inherit it:
 
-| How you run Friday | Grant access to |
+| How you run Ved | Grant access to |
 |------------------------|-----------------|
 | CLI (`ultron ask`, `ultron chat`) | Your terminal (Terminal, iTerm, Warp) |
-| Desktop app | `Friday.app`, which spawns `ultron serve` beneath it |
+| Desktop app | `Ved.app`, which spawns `ultron serve` beneath it |
 | launchd (`deploy/launchd/com.openjarvis.plist`) | The `ultron` binary, as its own entry |
 
 System Settings, then Privacy & Security, then Full Disk Access, then **+**.
@@ -161,7 +161,7 @@ touch it.
 
 ## What you can't do
 
-There's no computer use. Friday can't see your screen, move the pointer or
+There's no computer use. Ved can't see your screen, move the pointer or
 send keystrokes. No tool for it is registered and no input automation library
 appears anywhere in the codebase, so granting Accessibility or Screen Recording
 buys you nothing on its own.
@@ -209,4 +209,4 @@ For anything untrusted, reach for `docker_shell_exec` and
 - [Security](security.md) for scanners, the audit log and guardrails
 - [Tools](tools.md) for the full registry
 - [Code Assistant](code-assistant.md) for a narrower shell-enabled setup
-- [External MCP Servers](mcp-external-servers.md) for capabilities Friday doesn't ship
+- [External MCP Servers](mcp-external-servers.md) for capabilities Ved doesn't ship

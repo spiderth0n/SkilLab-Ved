@@ -1,6 +1,6 @@
 ---
 title: Quick Start
-description: Get up and running with Friday in minutes
+description: Get up and running with Ved in minutes
 search:
   boost: 3
 ---
@@ -14,7 +14,7 @@ search:
 
 ## What You Can Build
 
-Friday is a modular AI assistant framework. Here's what developers build with it:
+Ved is a modular AI assistant framework. Here's what developers build with it:
 
 === "Chat with Any Model"
 
@@ -117,14 +117,14 @@ Or generate a config with digest included:
 ultron init --digest
 ```
 
-This guide walks through the core workflows of Friday: the browser app, CLI, Python SDK, agents with tools, memory, benchmarks, and the API server.
+This guide walks through the core workflows of Ved: the browser app, CLI, Python SDK, agents with tools, memory, benchmarks, and the API server.
 
 !!! info "Prerequisites"
-    Make sure you have [installed Friday](installation.md) and have at least one inference backend running (e.g., `ollama serve`).
+    Make sure you have [installed Ved](installation.md) and have at least one inference backend running (e.g., `ollama serve`).
 
 ## Browser App
 
-The quickest way to experience Friday is the full chat UI running in your browser:
+The quickest way to experience Ved is the full chat UI running in your browser:
 
 ```bash
 git clone https://github.com/codeWithNitish01/OpenUltron.git
@@ -174,7 +174,7 @@ search backend it is configured with. Keys:
 [firecrawl.dev](https://www.firecrawl.dev/app/api-keys?utm_source=openjarvis&utm_medium=integration).
 
 The script does not automatically source `.env` files. Run `source .env`
-first if that is where you keep the key. Stop any existing Friday server
+first if that is where you keep the key. Stop any existing Ved server
 before restarting so it inherits the updated environment.
 
 To stop all services, press ++ctrl+c++ in the terminal.
@@ -214,13 +214,13 @@ See [Configuration](configuration.md) for the full config reference.
 
 ### Via CLI
 
-The simplest way to interact with Friday is the `ask` command:
+The simplest way to interact with Ved is the `ask` command:
 
 ```bash
 ultron ask "What is the capital of France?"
 ```
 
-Friday will auto-detect a running engine, select a model using the configured router policy, and return the response.
+Ved will auto-detect a running engine, select a model using the configured router policy, and return the response.
 
 #### CLI Options
 
@@ -239,7 +239,7 @@ Friday will auto-detect a running engine, select a model using the configured ro
 
 ### Via Python SDK
 
-The `Friday` class provides a high-level Python interface:
+The `Ved` class provides a high-level Python interface:
 
 ```python
 from ultron import Ultron
@@ -277,7 +277,7 @@ j = Ultron(config_path="/path/to/config.toml")
 ```
 
 !!! warning "Always call `close()`"
-    The `Friday` instance holds references to telemetry stores and memory backends. Call `j.close()` when you are done to release resources.
+    The `Ved` instance holds references to telemetry stores and memory backends. Call `j.close()` when you are done to release resources.
 
 ## Using Agents with Tools
 
@@ -332,7 +332,7 @@ The memory system lets you index documents and inject relevant context into quer
 
 ### Index Documents
 
-Index a file or directory. Friday chunks the content and stores it in the configured memory backend (SQLite/FTS5 by default).
+Index a file or directory. Ved chunks the content and stores it in the configured memory backend (SQLite/FTS5 by default).
 
 === "CLI"
 
@@ -391,7 +391,7 @@ Query the memory store to find relevant chunks:
 
 ### Automatic Context Injection
 
-When you have indexed documents, Friday automatically injects relevant context into your queries. The memory system searches for chunks matching your query and prepends them as system context before sending to the model.
+When you have indexed documents, Ved automatically injects relevant context into your queries. The memory system searches for chunks matching your query and prepends them as system context before sending to the model.
 
 To disable this behavior:
 
@@ -493,7 +493,7 @@ throughput (10 samples, 0 errors)
 
 ## Starting the API Server
 
-Friday provides an OpenAI-compatible API server for integration with existing tools and frontends.
+Ved provides an OpenAI-compatible API server for integration with existing tools and frontends.
 
 !!! note "Requires the `server` extra"
     ```bash
@@ -548,7 +548,7 @@ curl http://localhost:8000/v1/chat/completions \
 
 ## Telemetry
 
-Friday records telemetry for every inference call (timing, tokens, cost). View aggregated statistics:
+Ved records telemetry for every inference call (timing, tokens, cost). View aggregated statistics:
 
 ```bash
 ultron telemetry stats

@@ -24,7 +24,7 @@ These are the areas where active development is happening and contributions are 
 
 ## Workstreams
 
-Friday development is organized into **five independent workstreams**. Contributors can pick any track that matches their skills and interests — workstreams are designed to be worked on in parallel without blocking each other.
+Ved development is organized into **five independent workstreams**. Contributors can pick any track that matches their skills and interests — workstreams are designed to be worked on in parallel without blocking each other.
 
 Every item carries a maturity tag:
 
@@ -38,7 +38,7 @@ Every item carries a maturity tag:
 
 ### Workstream 1: Continuous Operators & Agents
 
-Operators are Friday's key differentiator — persistent, scheduled, stateful agents that run autonomously on personal devices. The current tick-based architecture (OperatorManager → TaskScheduler → AgentExecutor → OperativeAgent) is solid but needs hardening for truly long-horizon autonomy.
+Operators are Ved's key differentiator — persistent, scheduled, stateful agents that run autonomously on personal devices. The current tick-based architecture (OperatorManager → TaskScheduler → AgentExecutor → OperativeAgent) is solid but needs hardening for truly long-horizon autonomy.
 
 #### Where you can help
 
@@ -57,7 +57,7 @@ Operators are Friday's key differentiator — persistent, scheduled, stateful ag
 
 ### Workstream 2: Mobile & Messaging Clients
 
-Personal AI must be accessible from the devices people actually carry. Friday runs on laptops, workstations, and servers — users interact via their phones.
+Personal AI must be accessible from the devices people actually carry. Ved runs on laptops, workstations, and servers — users interact via their phones.
 
 **Currently supported:**
 
@@ -105,7 +105,7 @@ Personal AI's core tension: local models preserve privacy but lack capability; c
 
 ### Workstream 4: Tutorials & Documentation
 
-Friday has reference docs and four tutorials, but critical gaps remain in continuous agents, LM evaluation, learning approaches, and custom tools. Video tutorials are scoped as a contributor opportunity — written tutorials come first, with video scripts included so anyone can record.
+Ved has reference docs and four tutorials, but critical gaps remain in continuous agents, LM evaluation, learning approaches, and custom tools. Video tutorials are scoped as a contributor opportunity — written tutorials come first, with video scripts included so anyone can record.
 
 #### Where you can help
 
@@ -123,7 +123,7 @@ Friday has reference docs and four tutorials, but critical gaps remain in contin
 
 ### Workstream 5: Hardware Breadth
 
-Personal AI means running on the hardware people actually own. Each new hardware target expands who can use Friday and generates data for the research agenda (energy, cost, latency tradeoffs across silicon).
+Personal AI means running on the hardware people actually own. Each new hardware target expands who can use Ved and generates data for the research agenda (energy, cost, latency tradeoffs across silicon).
 
 Adding a new hardware target involves up to four components: hardware detection in `core/config.py`, an inference engine adapter in `engine/`, an energy monitor in `telemetry/`, and an entry in the GPU specs database in `telemetry/gpu_monitor.py`.
 

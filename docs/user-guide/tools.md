@@ -498,7 +498,7 @@ Schedules a new task for future or recurring execution.
 |-----------------|------------------------|--------------------------------------|
 | `once`          | `"2026-03-01T09:00:00Z"` | Run once at that UTC time           |
 | `interval`      | `"3600"`               | Run every 3600 seconds (1 hour)      |
-| `cron`          | `"0 9 * * 1-5"`        | Run at 09:00 UTC, Monday–Friday      |
+| `cron`          | `"0 9 * * 1-5"`        | Run at 09:00 UTC, Monday–Ved      |
 
 **Returns:** JSON with `task_id`, `next_run` (ISO 8601), and `status`.
 

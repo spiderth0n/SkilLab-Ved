@@ -1,4 +1,4 @@
-"""API key authentication middleware for the Friday server."""
+"""API key authentication middleware for the Ved server."""
 
 from __future__ import annotations
 

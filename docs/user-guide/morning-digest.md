@@ -4,7 +4,7 @@ A personalized daily briefing that collects data from your connected services, s
 
 ## Quickstart (5 minutes)
 
-### 1. Install and set up Friday
+### 1. Install and set up Ved
 
 ```bash
 git clone https://github.com/codeWithNitish01/OpenUltron.git
@@ -130,7 +130,7 @@ ultron digest --schedule       # Show current schedule
 
 ## Saying "Good morning"
 
-When chatting with Friday (via CLI, desktop, or browser), saying "Good morning" or "morning digest" automatically triggers the digest — no need to use the `digest` command explicitly.
+When chatting with Ved (via CLI, desktop, or browser), saying "Good morning" or "morning digest" automatically triggers the digest — no need to use the `digest` command explicitly.
 
 ## Configuration Reference
 

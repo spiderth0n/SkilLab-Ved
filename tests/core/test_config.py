@@ -113,10 +113,10 @@ class TestTomlLoading:
         must reach the runtime config, not be dropped by load_config()."""
         toml_file = tmp_path / "config.toml"
         toml_file.write_text(
-            '[system_prompt]\nprefix = "You are Friday."\nsoul_max_chars = 999\n'
+            '[system_prompt]\nprefix = "You are Ved."\nsoul_max_chars = 999\n'
         )
         cfg = load_config(toml_file)
-        assert cfg.system_prompt.prefix == "You are Friday."
+        assert cfg.system_prompt.prefix == "You are Ved."
         assert cfg.system_prompt.soul_max_chars == 999
 
     def test_config_without_system_prompt_block_defaults(self, tmp_path: Path) -> None:
@@ -247,11 +247,11 @@ class TestAgentConfigNew:
         )
 
     def test_default_system_prompt_anchors_identity(self) -> None:
-        """#540: the hardened wording must name Friday and explicitly
+        """#540: the hardened wording must name Ved and explicitly
         deny the model's training identity so distilled models stop
         claiming to be Claude/ChatGPT/etc."""
         prompt = AgentConfig().default_system_prompt
-        assert "Friday" in prompt
+        assert "Ved" in prompt
         assert "not Claude" in prompt
 
 
@@ -553,7 +553,7 @@ class TestWhatsAppBaileysChannelConfig:
     def test_defaults(self) -> None:
         wc = WhatsAppBaileysChannelConfig()
         assert wc.auth_dir == ""
-        assert wc.assistant_name == "Friday"
+        assert wc.assistant_name == "Ved"
         assert wc.assistant_has_own_number is False
 
     def test_custom_values(self) -> None:

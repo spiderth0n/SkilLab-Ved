@@ -28,7 +28,7 @@ _LOCK = threading.RLock()
 
 
 def _default_path() -> Path:
-    """Resolve the credentials file under the Friday root (env-aware)."""
+    """Resolve the credentials file under the Ved root (env-aware)."""
     return get_config_dir() / "credentials.toml"
 
 

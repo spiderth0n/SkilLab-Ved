@@ -113,7 +113,7 @@ class ZulipChannel(BaseChannel):
 
             meta = metadata or {}
             msg_type = meta.get("type", "stream")
-            topic = meta.get("topic", "Friday")
+            topic = meta.get("topic", "Ved")
 
             request: Dict[str, Any] = {
                 "type": msg_type,

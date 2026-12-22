@@ -1,6 +1,6 @@
 # Simple Chat
 
-A lightweight conversational AI with no tools and no agent overhead. This is the simplest possible Friday setup: just Ollama and a local model. Ideal for general-purpose chat, Q&A, brainstorming, and getting started quickly.
+A lightweight conversational AI with no tools and no agent overhead. This is the simplest possible Ved setup: just Ollama and a local model. Ideal for general-purpose chat, Q&A, brainstorming, and getting started quickly.
 
 ## Quickstart (3 minutes)
 
@@ -11,7 +11,7 @@ A lightweight conversational AI with no tools and no agent overhead. This is the
 ollama pull qwen3.5:4b
 ```
 
-### 2. Install and initialize Friday
+### 2. Install and initialize Ved
 
 ```bash
 git clone https://github.com/codeWithNitish01/OpenUltron.git

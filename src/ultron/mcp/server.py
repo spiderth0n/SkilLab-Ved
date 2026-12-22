@@ -1,4 +1,4 @@
-"""MCP Server — wraps Friday tools as MCP-discoverable tools."""
+"""MCP Server — wraps Ved tools as MCP-discoverable tools."""
 
 from __future__ import annotations
 
@@ -41,7 +41,7 @@ _TOOL_ANNOTATIONS: Dict[str, Dict[str, Any]] = {
 
 
 class MCPServer:
-    """MCP server that exposes Friday tools via JSON-RPC.
+    """MCP server that exposes Ved tools via JSON-RPC.
 
     Parameters
     ----------
@@ -254,7 +254,7 @@ class MCPServer:
                 "serverInfo": {
                     "name": self.SERVER_NAME,
                     "version": self.SERVER_VERSION,
-                    "title": "Friday Tool Server",
+                    "title": "Ved Tool Server",
                 },
             },
             id=req.id,

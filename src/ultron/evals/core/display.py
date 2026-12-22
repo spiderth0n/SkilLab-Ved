@@ -27,7 +27,7 @@ VERSION = "v1.8"
 
 
 def print_banner(console: Console) -> None:
-    """Print the Friday ASCII banner inside a styled panel."""
+    """Print the Ved ASCII banner inside a styled panel."""
     panel = Panel(
         OPENJARVIS_BANNER.rstrip(),
         border_style="cyan",

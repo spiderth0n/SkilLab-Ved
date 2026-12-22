@@ -1,4 +1,4 @@
-"""FastAPI application factory for the Friday API server."""
+"""FastAPI application factory for the Ved API server."""
 
 from __future__ import annotations
 
@@ -247,8 +247,8 @@ def create_app(
     )
 
     app = FastAPI(
-        title="Friday API",
-        description="OpenAI-compatible API server for Friday",
+        title="Ved API",
+        description="OpenAI-compatible API server for Ved",
         version="0.1.0",
     )
 

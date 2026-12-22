@@ -1,8 +1,8 @@
-"""Startup banner — Friday wordmark + tagline."""
+"""Startup banner — Ved wordmark + tagline."""
 
 from __future__ import annotations
 
-# "Friday" rendered in the figlet "standard" font. Stored as plain text
+# "Ved" rendered in the figlet "standard" font. Stored as plain text
 # (no inline Rich markup) so the backslashes in the glyphs don't collide with
 # Rich's [tag] markup or Python raw-string escaping — colour is applied at
 # print time via a style argument. The "standard" font renders a clearly
@@ -20,7 +20,7 @@ _TAGLINE = "Personal AI, On Personal Devices"
 
 
 def print_banner(quiet: bool = False) -> None:
-    """Print the Friday startup banner. No-op when quiet."""
+    """Print the Ved startup banner. No-op when quiet."""
     if quiet:
         return
     try:

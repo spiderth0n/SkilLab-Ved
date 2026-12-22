@@ -1,6 +1,6 @@
-"""Friday's look: the orb, or the humanoid 3D hologram (Sentinel mode).
+"""Ved's look: the orb, or the humanoid 3D hologram (Sentinel mode).
 
-The choice is saved here; the Friday window reads it and draws the hologram in place of
+The choice is saved here; the Ved window reads it and draws the hologram in place of
 the orb. The desktop app reports its voice state so the hologram also reacts to
 wake-word conversations.
 """
@@ -19,7 +19,7 @@ TOOLS = [
         "function": {
             "name": "sentinel_mode",
             "description": (
-                "Switch Friday's look between the humanoid 3D hologram (Sentinel "
+                "Switch Ved's look between the humanoid 3D hologram (Sentinel "
                 "mode; also called humanoid, human version, hologram, avatar) and "
                 "the usual orb. on=true shows the humanoid, on=false the orb."
             ),

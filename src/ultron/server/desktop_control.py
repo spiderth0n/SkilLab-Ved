@@ -1,6 +1,6 @@
-"""Friday desktop control: real mouse clicks and key presses in any Windows app.
+"""Ved desktop control: real mouse clicks and key presses in any Windows app.
 
-Friday finds *where* to click with Windows UI Automation (the accessibility
+Ved finds *where* to click with Windows UI Automation (the accessibility
 tree screen readers use: every button's name and on-screen rectangle), then
 moves the real mouse there and clicks, like a person would. That also works on
 the browser's own prompts (e.g. Edge's "Open DevTools?") and native apps.

@@ -532,7 +532,7 @@ Trace
 ## Optimization Framework
 
 The optimization subsystem (`learning/optimize/`) provides LLM-guided search
-over Friday's 5-primitive configuration space. It automates finding optimal
+over Ved's 5-primitive configuration space. It automates finding optimal
 configurations for accuracy, latency, cost, and energy consumption.
 
 ### Components

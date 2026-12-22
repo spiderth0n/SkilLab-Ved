@@ -199,7 +199,7 @@ def test_ultron_brain_default_wiring_includes_optional_modules(monkeypatch) -> N
 
 
 def test_browser_devtools_presses_real_f12_when_desktop_control_on(monkeypatch) -> None:
-    """Default: a real F12 in the Friday Edge (keeps the page), no relaunch."""
+    """Default: a real F12 in the Ved Edge (keeps the page), no relaunch."""
     from ultron.server import browser_control, ultron_brain
 
     monkeypatch.setattr(browser_control, "_last_f12", 0.0)
@@ -225,7 +225,7 @@ def test_browser_devtools_presses_real_f12_when_desktop_control_on(monkeypatch) 
 
 
 def test_desktop_control_is_off_outside_windows(monkeypatch) -> None:
-    """Friday: the Windows-only desktop control must not load on Linux/macOS."""
+    """Ved: the Windows-only desktop control must not load on Linux/macOS."""
     from ultron.server import ultron_brain
 
     monkeypatch.delenv("ULTRON_DISABLE_DESKTOP_CONTROL", raising=False)

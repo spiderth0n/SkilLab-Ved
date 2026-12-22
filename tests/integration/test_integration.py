@@ -487,7 +487,7 @@ class TestRewardTelemetryIntegration:
 
 
 class TestSDKImport:
-    """Verify Friday class is importable from openjarvis."""
+    """Verify Ved class is importable from openjarvis."""
 
     def test_ultron_imports(self):
         from ultron import Ultron

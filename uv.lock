@@ -2056,7 +2056,7 @@ wheels = [
 ]
 
 [[package]]
-name = "friday"
+name = "ved"
 source = { editable = "." }
 dependencies = [
     { name = "aiohttp" },

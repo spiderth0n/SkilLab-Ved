@@ -1,4 +1,4 @@
-"""Command-line interface for Friday (Click-based)."""
+"""Command-line interface for Ved (Click-based)."""
 
 from __future__ import annotations
 
@@ -35,7 +35,7 @@ def _should_skip_update_check(ctx: click.Context, argv: list[str]) -> bool:
 
 
 @click.group(
-    help="Friday — modular AI assistant backend",
+    help="Ved — modular AI assistant backend",
     invoke_without_command=True,
 )
 @click.version_option(version=ultron.__version__, prog_name="ultron")

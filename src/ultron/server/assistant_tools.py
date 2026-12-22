@@ -1,4 +1,4 @@
-"""Friday assistant tools: memory, reminders, calendar, morning brief, screen
+"""Ved assistant tools: memory, reminders, calendar, morning brief, screen
 reading, media/volume/brightness, files, clipboard, lock and power.
 
 Same interface as pc_control: TOOLS, NAMES, run(name, args, said) and
@@ -312,7 +312,7 @@ def _scheduler() -> None:
                 push_event("brief", text)
                 _telegram(f"☀️ {text}")
         except Exception:
-            logger.warning("Friday scheduler error", exc_info=True)
+            logger.warning("Ved scheduler error", exc_info=True)
         time.sleep(15)
 
 

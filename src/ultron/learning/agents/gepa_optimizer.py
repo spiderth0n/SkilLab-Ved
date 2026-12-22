@@ -1,6 +1,6 @@
 """GEPA agent optimizer -- Pareto-efficient evolutionary optimization.
 
-Uses GEPA's adapter pattern to bridge Friday traces into GEPA's
+Uses GEPA's adapter pattern to bridge Ved traces into GEPA's
 evolutionary optimization framework. Outputs TOML config updates
 written via AgentConfigEvolver.
 """
@@ -27,7 +27,7 @@ except ImportError:
 
 
 class UltronGEPAAdapter:
-    """Implements GEPA's adapter protocol for Friday agents.
+    """Implements GEPA's adapter protocol for Ved agents.
 
     Bridges trace data into GEPA's optimization framework via
     the ``assess()`` and ``make_reflective_dataset()`` methods.

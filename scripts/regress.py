@@ -151,7 +151,7 @@ def sanity() -> None:
 
 
 def live() -> None:
-    print("Live (running Friday)")
+    print("Live (running Ved)")
     code, _ = http("/health")
     check("API health :8001", code == 200)
     if code != 200:
@@ -180,7 +180,7 @@ def live() -> None:
         "Reply with just the word OK."
     )  # ponytail: one cloud round trip proves OmniRoute + ultron-free combo
     check("cloud brain (OmniRoute)", bool(t) and not t.startswith("HTTP"), t[:60])
-    code, wav = http("/v1/ultron/speak", {"text": "Friday online."})
+    code, wav = http("/v1/ultron/speak", {"text": "Ved online."})
     check("voice /speak", code == 200 and len(wav) > 1000)
 
 

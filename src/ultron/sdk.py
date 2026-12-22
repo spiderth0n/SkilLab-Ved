@@ -1,4 +1,4 @@
-"""High-level Python SDK for Friday."""
+"""High-level Python SDK for Ved."""
 
 from __future__ import annotations
 
@@ -122,7 +122,7 @@ class MemoryHandle:
 
 
 class Ultron:
-    """High-level Friday SDK.
+    """High-level Ved SDK.
 
     Usage::
 
@@ -191,7 +191,7 @@ class Ultron:
 
     @property
     def version(self) -> str:
-        """Return the Friday version string."""
+        """Return the Ved version string."""
         return ultron.__version__
 
     def _ensure_engine(self) -> None:

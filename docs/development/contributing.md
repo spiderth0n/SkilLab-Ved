@@ -1,7 +1,7 @@
 # Contributing Guide
 
 This guide covers how to set up a development environment, run tests, and
-contribute code to Friday.
+contribute code to Ved.
 
 ---
 
@@ -54,7 +54,7 @@ uv run ultron --help      # Show all subcommands
 
 ## Running Tests
 
-Friday uses [pytest](https://docs.pytest.org/) with approximately 1,000+
+Ved uses [pytest](https://docs.pytest.org/) with approximately 1,000+
 tests organized by module.
 
 ### Full Test Suite
@@ -125,7 +125,7 @@ uv run pytest tests/ -m "not cloud" -v   # Skip cloud tests
 
 ## Linting
 
-Friday uses [Ruff](https://docs.astral.sh/ruff/) for linting, configured
+Ved uses [Ruff](https://docs.astral.sh/ruff/) for linting, configured
 in `pyproject.toml`:
 
 ```bash
@@ -175,7 +175,7 @@ The source code is organized under `src/ultron/`:
 ```
 src/ultron/
     __init__.py                 # Package root, __version__
-    sdk.py                      # Friday class — high-level Python SDK
+    sdk.py                      # Ved class — high-level Python SDK
 
     core/                       # Shared infrastructure
         config.py               # UltronConfig, hardware detection, TOML loader

@@ -1,4 +1,4 @@
-"""Friday's bug-bounty session: scoped recon and reporting for authorized testing.
+"""Ved's bug-bounty session: scoped recon and reporting for authorized testing.
 
 Same interface as the other tool modules (TOOLS, NAMES, run, execute).
 
@@ -300,7 +300,7 @@ def _probe(url: str) -> dict[str, Any] | None:
             url,
             timeout=15,
             follow_redirects=True,
-            headers={"User-Agent": "Mozilla/5.0 (Friday bug-bounty recon)"},
+            headers={"User-Agent": "Mozilla/5.0 (Ved bug-bounty recon)"},
         )
     except Exception:
         return None
@@ -419,7 +419,7 @@ def _report(data: dict[str, Any]) -> Path:
     lines = [
         f"# Bug-bounty report: {data['program']}",
         "",
-        f"_Generated {datetime.now():%Y-%m-%d %H:%M} by Friday — authorized testing only._",
+        f"_Generated {datetime.now():%Y-%m-%d %H:%M} by Ved — authorized testing only._",
         "",
         "## Scope",
         f"- In scope: {', '.join(data.get('in_scope', [])) or '(none)'}",

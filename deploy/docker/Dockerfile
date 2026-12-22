@@ -1,7 +1,7 @@
-# Friday image: React UI + Python server (+ the native Rust extension), one container.
+# Ved image: React UI + Python server (+ the native Rust extension), one container.
 # Derived from Open Ultron's deploy/docker/Dockerfile (Apache-2.0); see NOTICE.
 #
-# Build from the repository root:  docker build -f deploy/docker/Dockerfile -t friday .
+# Build from the repository root:  docker build -f deploy/docker/Dockerfile -t ved .
 # (docker compose does this for you: see ../../docker-compose.yml)
 #
 # Base images are pinned to an immutable digest (in addition to a human-readable
@@ -45,9 +45,9 @@ WORKDIR /app
 COPY pyproject.toml uv.lock README.md ./
 # Extras to install, space separated. "server" is the web UI + API (text chat, and voice
 # through the browser). Add "speech" for server-side speech-to-text (faster-whisper).
-ARG FRIDAY_EXTRAS="server"
+ARG VED_EXTRAS="server"
 RUN pip install --no-cache-dir uv && \
-    uv export --frozen --no-dev $(for e in $FRIDAY_EXTRAS; do printf -- '--extra %s ' "$e"; done) --no-emit-project > requirements.txt && \
+    uv export --frozen --no-dev $(for e in $VED_EXTRAS; do printf -- '--extra %s ' "$e"; done) --no-emit-project > requirements.txt && \
     uv pip install --system --no-deps -r requirements.txt && \
     uv pip install --system --no-deps "maturin>=1.12.6,<2"
 
@@ -87,7 +87,7 @@ RUN groupadd --system --gid 10001 openjarvis && \
     useradd --system --uid 10001 --gid openjarvis \
         --create-home --home-dir /home/openjarvis openjarvis
 ENV HOME=/home/openjarvis
-# Friday keeps its config, memory and voice print in ~/.openjarvis; docker-compose mounts
+# Ved keeps its config, memory and voice print in ~/.openjarvis; docker-compose mounts
 # a named volume here, so it must exist and belong to the unprivileged user.
 RUN mkdir -p /home/openjarvis/.openjarvis && chown -R openjarvis:openjarvis /home/openjarvis
 USER openjarvis

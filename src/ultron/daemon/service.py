@@ -5,7 +5,7 @@ from pathlib import Path
 
 SYSTEMD_TEMPLATE = """\
 [Unit]
-Description=Friday Gateway Daemon
+Description=Ved Gateway Daemon
 After=network.target
 
 [Service]

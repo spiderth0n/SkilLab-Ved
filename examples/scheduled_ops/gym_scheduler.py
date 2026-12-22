@@ -79,7 +79,7 @@ def main(
         j = Ultron(**kwargs)  # type: ignore[arg-type]
     except Exception as exc:
         click.echo(
-            f"Error: Could not initialize Friday: {exc}\n\n"
+            f"Error: Could not initialize Ved: {exc}\n\n"
             "Make sure an inference engine is running (e.g. `ollama serve`) "
             "and the openjarvis package is installed (`uv sync`).",
             err=True,

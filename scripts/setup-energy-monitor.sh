@@ -25,7 +25,7 @@ arch="$(uname -m)"
 case "$os" in
 Darwin)
     if [ "$arch" != "arm64" ]; then
-        echo "Intel Macs expose no energy counters Friday can read." >&2
+        echo "Intel Macs expose no energy counters Ved can read." >&2
         exit 1
     fi
     extra="energy-apple"

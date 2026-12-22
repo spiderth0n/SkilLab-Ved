@@ -9,7 +9,7 @@ This tutorial walks through `examples/deep_research/research.py` — a standalon
 
 !!! tip "Prerequisites"
     - Python 3.10 or later
-    - Friday installed: run `uv sync --extra dev` from the repository root
+    - Ved installed: run `uv sync --extra dev` from the repository root
     - An inference engine running — either Ollama locally (see below) or a cloud API key in your `.env` file
 
 ## Quick Start
@@ -37,12 +37,12 @@ python examples/deep_research/research.py "climate policy trends" \
 
 ## How It Works
 
-The script creates a `Friday` instance and delegates the research task to an `OrchestratorAgent` with five tools wired in. The orchestrator iterates through multiple tool-calling turns, deciding at each step whether to search, store, think, or synthesize.
+The script creates a `Ved` instance and delegates the research task to an `OrchestratorAgent` with five tools wired in. The orchestrator iterates through multiple tool-calling turns, deciding at each step whether to search, store, think, or synthesize.
 
 ```mermaid
 sequenceDiagram
     participant U as User
-    participant J as Friday SDK
+    participant J as Ved SDK
     participant O as OrchestratorAgent
     participant W as web_search
     participant T as think
@@ -91,7 +91,7 @@ finally:
     j.close()
 ```
 
-1. Creates a `Friday` instance targeting the local Ollama engine with `qwen3:8b`. Both parameters are optional — omitting them uses auto-detected defaults from `~/.openjarvis/config.toml`.
+1. Creates a `Ved` instance targeting the local Ollama engine with `qwen3:8b`. Both parameters are optional — omitting them uses auto-detected defaults from `~/.openjarvis/config.toml`.
 2. Selects the `OrchestratorAgent`, which runs a multi-turn tool-calling loop rather than a single round-trip.
 3. The tool list is passed directly to the agent. All five tools are registered in the tool registry and need no further configuration.
 4. The system prompt instructs the model to cite sources and distinguish facts from emerging claims.

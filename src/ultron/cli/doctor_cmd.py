@@ -1,4 +1,4 @@
-"""``ultron doctor`` — run diagnostic checks on the Friday installation."""
+"""``ultron doctor`` — run diagnostic checks on the Ved installation."""
 
 from __future__ import annotations
 
@@ -470,7 +470,7 @@ def _results_to_dicts(checks: List[CheckResult]) -> List[Dict[str, Any]]:
     help="Also probe engines outside this device (including LAN endpoints).",
 )
 def doctor(as_json: bool, probe_remote: bool) -> None:
-    """Run diagnostic checks on your Friday installation."""
+    """Run diagnostic checks on your Ved installation."""
     checks = _run_all_checks(probe_remote=probe_remote)
 
     if as_json:
@@ -479,7 +479,7 @@ def doctor(as_json: bool, probe_remote: bool) -> None:
 
     console = Console()
     console.print()
-    console.print("[bold]Friday Doctor[/bold]")
+    console.print("[bold]Ved Doctor[/bold]")
     console.print()
 
     table = Table(show_header=True, header_style="bold")

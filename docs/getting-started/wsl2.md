@@ -1,6 +1,6 @@
 # WSL2 Install
 
-Friday on Windows installs two ways: **WSL2** (this page — the
+Ved on Windows installs two ways: **WSL2** (this page — the
 recommended path; identical to native Linux) or **[native Windows
 (advanced)](windows-native.md)** (Phase-1; PowerShell installer, no
 WSL2 / no Docker). Pick WSL2 for the smoothest experience.
@@ -15,7 +15,7 @@ wsl --install
 
 Then open the Ubuntu (or Debian) shell that gets installed.
 
-## Install Friday
+## Install Ved
 
 ```bash
 curl -fsSL https://codeWithNitish01.github.io/OpenUltron/install.sh | bash

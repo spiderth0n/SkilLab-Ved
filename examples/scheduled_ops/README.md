@@ -1,10 +1,10 @@
 # Scheduled Personal Ops
 
-This tutorial demonstrates how to use Friday to run **autonomous scheduled agents** that perform recurring personal tasks on a cron-like schedule.
+This tutorial demonstrates how to use Ved to run **autonomous scheduled agents** that perform recurring personal tasks on a cron-like schedule.
 
 ## What This Demonstrates
 
-- Using the `Friday` SDK with different agent types (`orchestrator`, `native_react`) and tool sets
+- Using the `Ved` SDK with different agent types (`orchestrator`, `native_react`) and tool sets
 - Configuring recurring schedules via TOML and the `ultron scheduler` CLI
 - Integrating with the `TaskScheduler` Python API for programmatic task registration
 - Graceful error handling when an inference engine is not available
@@ -125,5 +125,5 @@ See `ultron channel list` for all available channels.
 - **Review window**: Use `--days 14` with `code_review.py` for a two-week review cycle.
 - **Different agents**: Swap `orchestrator` for `native_react` (or vice versa) in the scripts to compare agent behavior.
 - **Add tools**: Extend the `tools` list in any script (e.g., add `"calculator"` or `"file_write"` for saving reports to disk).
-- **Model selection**: Use `--model` to target a specific model, or let Friday auto-select from what is available.
+- **Model selection**: Use `--model` to target a specific model, or let Ved auto-select from what is available.
 - **Cron expressions**: Standard five-field cron syntax is supported. Install `croniter` for full expression parsing; without it, basic hour/minute patterns still work.

@@ -31,7 +31,7 @@ jobs:
       - run: uv run ruff check src/ tests/
       - run: uv run ruff format --check src/ tests/
       - name: Launcher script parses
-        run: bash -n friday
+        run: bash -n ved
 
   test:
     name: Python tests
@@ -82,7 +82,7 @@ jobs:
     name: Docker Compose config
     runs-on: ubuntu-latest
     env:
-      FRIDAY_API_KEY: ci-placeholder-not-a-secret
+      VED_API_KEY: ci-placeholder-not-a-secret
     steps:
       - uses: actions/checkout@v7
       - run: docker compose -f docker-compose.yml config --quiet
@@ -97,4 +97,4 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - run: docker build --file deploy/docker/Dockerfile --tag friday:ci .
+      - run: docker build --file deploy/docker/Dockerfile --tag ved:ci .

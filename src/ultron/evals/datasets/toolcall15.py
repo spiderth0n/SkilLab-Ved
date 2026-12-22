@@ -416,7 +416,7 @@ SCENARIOS: List[Dict[str, Any]] = [
                 }
             ),
         },
-        # Reference date is 2026-03-20 (Friday), next Monday = 2026-03-23
+        # Reference date is 2026-03-20 (Ved), next Monday = 2026-03-23
         "reference_date": "2026-03-20",
     },
     {

@@ -1,12 +1,12 @@
 <#
 .SYNOPSIS
-    Register / unregister the Friday Windows scheduled task.
+    Register / unregister the Ved Windows scheduled task.
 
 .DESCRIPTION
     The Windows equivalent of deploy/systemd/openjarvis.service and
     deploy/launchd/com.openjarvis.plist.
 
-    Registers a per-user scheduled task named "Friday" that starts
+    Registers a per-user scheduled task named "Ved" that starts
     `ultron serve` at logon and restarts on failure. Loopback default
     (127.0.0.1) so no API key is required — matches launchd parity.
 
@@ -16,7 +16,7 @@
       status    — show task state
 
     Arguments (install only):
-      -InstallRoot <path>  default: %LOCALAPPDATA%\Friday (matches
+      -InstallRoot <path>  default: %LOCALAPPDATA%\Ved (matches
                            install.ps1's default)
       -ListenHost <addr>   default: 127.0.0.1 (loopback). Set to 0.0.0.0
                            ONLY if you also set $env:OPENJARVIS_API_KEY
@@ -42,7 +42,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$TaskName = 'Friday'
+$TaskName = 'Ved'
 
 function Write-Info  ($msg) { Write-Host "[info]  $msg" -ForegroundColor Cyan }
 function Write-Ok    ($msg) { Write-Host "[ok]    $msg" -ForegroundColor Green }
@@ -58,7 +58,7 @@ function Get-DefaultInstallRoot {
     # work today, but $script: is the explicit contract).
     if ($script:InstallRoot) { return $script:InstallRoot }
     if ($env:OPENJARVIS_HOME) { return $env:OPENJARVIS_HOME }
-    return (Join-Path $env:LOCALAPPDATA 'Friday')
+    return (Join-Path $env:LOCALAPPDATA 'Ved')
 }
 
 # ---------------------------------------------------------------------------
@@ -69,7 +69,7 @@ function Install-Task {
     $root = Get-DefaultInstallRoot
     $srcDir = Join-Path $root 'src'
     if (-not (Test-Path $srcDir)) {
-        Write-Fail "Friday source not found at $srcDir. Run install.ps1 first."
+        Write-Fail "Ved source not found at $srcDir. Run install.ps1 first."
     }
 
     $uvCmd = Get-Command uv -ErrorAction SilentlyContinue
@@ -153,7 +153,7 @@ then re-run with -ListenHost 0.0.0.0.
         -Trigger $trigger `
         -Settings $settings `
         -Principal $principal `
-        -Description 'Friday API server (loopback default — see deploy/windows/README.md)' | Out-Null
+        -Description 'Ved API server (loopback default — see deploy/windows/README.md)' | Out-Null
 
     Write-Ok "Task '$TaskName' registered."
     Write-Info "It will start automatically at next logon."

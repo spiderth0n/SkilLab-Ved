@@ -1,4 +1,4 @@
-"""Friday Agent backend — agent-level inference with tool calling."""
+"""Ved Agent backend — agent-level inference with tool calling."""
 
 from __future__ import annotations
 
@@ -78,7 +78,7 @@ class UltronAgentBackend(InferenceBackend):
 
     @property
     def framework_commit_value(self) -> str:
-        """Friday repo HEAD commit (for telemetry tagging)."""
+        """Ved repo HEAD commit (for telemetry tagging)."""
         from ultron.evals.backends._commit_util import openjarvis_commit
 
         return openjarvis_commit()

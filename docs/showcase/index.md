@@ -1,11 +1,11 @@
 ---
 title: Showcase
-description: What people actually do with Friday — outcomes first, scripts later
+description: What people actually do with Ved — outcomes first, scripts later
 ---
 
 # Showcase
 
-These are stories from people who use Friday day to day. Each entry shows the **result** — a screenshot, a paragraph of context, and a short link to the docs that explain how to build it. If you're trying to figure out whether Friday is worth a weekend of your time, start here.
+These are stories from people who use Ved day to day. Each entry shows the **result** — a screenshot, a paragraph of context, and a short link to the docs that explain how to build it. If you're trying to figure out whether Ved is worth a weekend of your time, start here.
 
 !!! tip "New here?"
     The Showcase answers *"what's possible?"*. When you find something you want for yourself, follow the **How I set this up** link at the bottom of each page — it lands on a [Tutorial](../tutorials/index.md) that walks through the build.
@@ -24,7 +24,7 @@ These are stories from people who use Friday day to day. Each entry shows the **
 
     ---
 
-    Tell Friday you're allergic to shellfish once. Three months later it brings it up when you're restaurant-planning. Plain markdown files, no vector-DB tricks.
+    Tell Ved you're allergic to shellfish once. Three months later it brings it up when you're restaurant-planning. Plain markdown files, no vector-DB tricks.
 
     [:octicons-arrow-right-24: See it](persistent-memory.md)
 
@@ -40,7 +40,7 @@ These are stories from people who use Friday day to day. Each entry shows the **
 
     ---
 
-    Friday answers questions in your private Discord while you sleep. Reads your notes, checks your calendar, schedules things, replies in your voice.
+    Ved answers questions in your private Discord while you sleep. Reads your notes, checks your calendar, schedules things, replies in your voice.
 
     [:octicons-arrow-right-24: See it](discord-companion.md)
 
@@ -48,7 +48,7 @@ These are stories from people who use Friday day to day. Each entry shows the **
 
     ---
 
-    Review a pull request on a transatlantic flight. Friday reads the diff, the surrounding files, and the project conventions — without an internet connection.
+    Review a pull request on a transatlantic flight. Ved reads the diff, the surrounding files, and the project conventions — without an internet connection.
 
     [:octicons-arrow-right-24: See it](coding-assistant.md)
 
@@ -58,7 +58,7 @@ These are stories from people who use Friday day to day. Each entry shows the **
 
 ## Share your setup
 
-The Showcase grows from real users. If you've built something interesting on top of Friday — or just have a configuration you're proud of — the format is simple and the bar is low:
+The Showcase grows from real users. If you've built something interesting on top of Ved — or just have a configuration you're proud of — the format is simple and the bar is low:
 
 1. **One-sentence hook**: what does this *do for you*?
 2. **A screenshot or 15-second screen recording**: the visible result.

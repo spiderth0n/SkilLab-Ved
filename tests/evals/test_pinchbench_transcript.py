@@ -60,7 +60,7 @@ def test_events_to_transcript_tool_call_pair():
 
 
 def test_events_to_transcript_tool_name_mapping():
-    """Friday tool names are mapped to PinchBench-expected names."""
+    """Ved tool names are mapped to PinchBench-expected names."""
     from ultron.evals.scorers.pinchbench import events_to_transcript
 
     events = [

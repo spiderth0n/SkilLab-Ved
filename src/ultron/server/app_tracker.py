@@ -1,4 +1,4 @@
-"""Windows app-usage tracker for Friday ("what apps did I use today?").
+"""Windows app-usage tracker for Ved ("what apps did I use today?").
 
 Every 5 s, records which app is in the foreground, unless the user has been
 idle for 2+ minutes. Only app names are stored (never window titles: they can

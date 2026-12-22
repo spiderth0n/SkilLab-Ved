@@ -1473,7 +1473,7 @@ Create `docs/user-guide/mining-apple-silicon.md`:
 ````markdown
 # Mining Pearl on Apple Silicon (and other CPU hosts)
 
-Friday can mine the [Pearl](https://github.com/pearl-research-labs/pearl) chain
+Ved can mine the [Pearl](https://github.com/pearl-research-labs/pearl) chain
 on Apple Silicon Macs (M1/M2/M3/M4) using the `cpu-pearl` provider. **This is
 v1**: decoupled CPU mining. Your existing local LLM workflow (Ollama, MLX-LM,
 llama.cpp, vLLM) is untouched; mining runs in the background as a separate
@@ -1508,7 +1508,7 @@ plugin. v3 may add a native Metal kernel. **Neither is shipped today.**
 ## Install
 
 ```bash
-# from your Friday repo
+# from your Ved repo
 uv sync --extra mining-pearl-cpu
 ```
 

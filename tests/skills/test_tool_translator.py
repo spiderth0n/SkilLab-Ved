@@ -1,4 +1,4 @@
-"""Tests for ToolTranslator — translate external tool names to Friday."""
+"""Tests for ToolTranslator — translate external tool names to Ved."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Optimization framework for Friday configuration tuning."""
+"""Optimization framework for Ved configuration tuning."""
 
 from ultron.learning.optimize.config import (
     load_benchmark_specs,

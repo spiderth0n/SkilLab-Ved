@@ -72,7 +72,7 @@ _CONTEXTS = [
         "key_priorities": "CFO meeting needs cost data, rate limiting implementation, community issues",
     },
     {
-        "date": "Friday, December 5, 2025",
+        "date": "Ved, December 5, 2025",
         "calendar": "- 9:00 AM: Team standup\n- 10:00 AM: Retrospective\n- 12:00 PM: Team lunch\n- 3:00 PM: Release planning for v3.0",
         "todos": "- Tag v2.9.1 release\n- Update changelog\n- Clear inbox (20+ unread)\n- Submit expense report\n- Plan next week's priorities",
         "news_topics": "open source funding, AI regulation, developer tools",
@@ -112,7 +112,7 @@ _CONTEXTS = [
         "key_priorities": "Board presentation today, PTO approvals needed, new hire accepted",
     },
     {
-        "date": "Friday, December 12, 2025",
+        "date": "Ved, December 12, 2025",
         "calendar": "- 9:00 AM: Team standup\n- 10:00 AM: Post-board debrief with CEO\n- 11:30 AM: Release review\n- 2:00 PM: End of year planning",
         "todos": "- Send board meeting follow-up notes\n- Plan Q1 OKRs\n- Review and approve Q4 bonuses\n- Archive completed project boards\n- Buy holiday gifts for team",
         "news_topics": "year-end reviews, tech trends 2026, planning",
@@ -152,7 +152,7 @@ _CONTEXTS = [
         "key_priorities": "Performance reviews writing, v3.0 architecture decisions, code freeze approaching",
     },
     {
-        "date": "Friday, December 19, 2025",
+        "date": "Ved, December 19, 2025",
         "calendar": "- 9:00 AM: Team standup (last of the year)\n- 10:00 AM: Year-end retrospective\n- 12:00 PM: Holiday lunch\n- 2:00 PM: Wrap-up and handoffs",
         "todos": "- Submit performance reviews (due Mon)\n- Document handoff for holiday oncall\n- Send team thank-you notes\n- Set out-of-office auto-reply\n- Final check on monitoring alerts",
         "news_topics": "year in review, tech predictions 2026",

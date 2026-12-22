@@ -1,6 +1,6 @@
 # Channel Integrations
 
-Friday ships adapters for many messaging platforms.
+Ved ships adapters for many messaging platforms.
 
 ## Telegram
 

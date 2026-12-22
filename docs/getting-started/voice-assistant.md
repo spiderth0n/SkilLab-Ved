@@ -1,13 +1,13 @@
 ---
 title: PC Voice Assistant & Agent Setup
-description: Official non-interactive setup path for the Friday PC voice assistant and HUD
+description: Official non-interactive setup path for the Ved PC voice assistant and HUD
 search:
   boost: 3
 ---
 
 # PC Voice Assistant & Agent-Driven Setup
 
-This guide provides the official, self-contained setup path for running Friday's PC voice assistant (desktop orb, wake word, speech-to-text, text-to-speech, and HUD). Every step uses non-interactive commands so both developers and automated setup agents can execute them directly from this repository without relying on third-party setup guides.
+This guide provides the official, self-contained setup path for running Ved's PC voice assistant (desktop orb, wake word, speech-to-text, text-to-speech, and HUD). Every step uses non-interactive commands so both developers and automated setup agents can execute them directly from this repository without relying on third-party setup guides.
 
 ---
 
@@ -27,8 +27,8 @@ This guide provides the official, self-contained setup path for running Friday's
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/spiderth0n/Friday.git
-cd Friday
+git clone https://github.com/spiderth0n/SkilLab-Ved.git
+cd Ved
 ```
 
 ---
@@ -65,7 +65,7 @@ Start Ollama and pull the default local fallback model:
 ollama pull qwen3.5:2b
 ```
 
-Initialize Friday configuration non-interactively (no prompts, no telemetry opt-in):
+Initialize Ved configuration non-interactively (no prompts, no telemetry opt-in):
 
 ```bash
 uv run ultron init --engine ollama --no-download --no-analytics --force
@@ -127,7 +127,7 @@ curl -fsS http://127.0.0.1:8000/health
   .venv\Scripts\pythonw.exe -m ultron.ultron_desktop --open
   ```
 
-  Or double-click `Start Friday.cmd` in the repository root.
+  Or double-click `Start Ved.cmd` in the repository root.
 
 - **Any OS (API server + browser HUD)**:
 
@@ -141,7 +141,7 @@ curl -fsS http://127.0.0.1:8000/health
 
 ## Security defaults
 
-- **Loopback-only binding**: Friday binds `127.0.0.1` by default and refuses non-loopback binds without `OPENJARVIS_API_KEY`.
+- **Loopback-only binding**: Ved binds `127.0.0.1` by default and refuses non-loopback binds without `OPENJARVIS_API_KEY`.
 - **Confirmation gates**: Destructive PC actions, outbound email sends, and risky browser clicks require explicit user confirmation before execution.
 - **Secret redaction**: API keys, tokens, and credentials are redacted before tool output reaches a cloud model or action log.
 - **Non-interactive Windows installer**: Automated environments on Windows can also invoke `deploy/windows/install.ps1 -SkipService` (or set `$env:OPENJARVIS_SKIP_SERVICE = '1'`).

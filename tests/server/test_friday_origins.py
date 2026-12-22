@@ -1,4 +1,4 @@
-"""Origin and Host guard of the Friday routes (CSRF and DNS-rebinding protection)."""
+"""Origin and Host guard of the Ved routes (CSRF and DNS-rebinding protection)."""
 
 import importlib
 
@@ -50,16 +50,16 @@ def test_foreign_origin_is_refused(monkeypatch):
 def test_foreign_host_is_refused_by_default(monkeypatch):
     brain = _load(monkeypatch)
     with pytest.raises(HTTPException) as exc:
-        brain._check(_request("friday.example.com"))
+        brain._check(_request("ved.example.com"))
     assert exc.value.status_code == 403
 
 
 def test_trusted_proxy_host_can_be_added(monkeypatch):
     brain = _load(
         monkeypatch,
-        ULTRON_ALLOWED_HOSTS="Friday.Example.com",
-        ULTRON_ALLOWED_ORIGINS="https://friday.example.com",
+        ULTRON_ALLOWED_HOSTS="Ved.Example.com",
+        ULTRON_ALLOWED_ORIGINS="https://ved.example.com",
     )
-    brain._check(_request("friday.example.com", "https://friday.example.com"))
+    brain._check(_request("ved.example.com", "https://ved.example.com"))
     with pytest.raises(HTTPException):
         brain._check(_request("other.example.com"))

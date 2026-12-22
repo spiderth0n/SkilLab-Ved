@@ -1,5 +1,5 @@
 /**
- * Friday Claude Agent SDK runner.
+ * Ved Claude Agent SDK runner.
  *
  * Reads one JSON request from stdin and writes one sentinel-delimited JSON
  * response to stdout.

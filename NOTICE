@@ -1,6 +1,7 @@
-Friday
-Copyright 2026 Friday contributors (https://github.com/spiderth0n/Friday)
+Ved
+Copyright 2026 Ved contributors (https://github.com/spiderth0n/SkilLab-Ved)
 
+Ved is copied from Friday (https://github.com/spiderth0n/Friday) with its full history, and is renamed from "Friday" to "Ved".
 Friday is a modified version (a derivative work) of Open Ultron, which is itself
 a derivative of OpenJarvis. All three are licensed under the Apache License,
 Version 2.0. The full licence text is in the LICENSE file, as required.
@@ -11,7 +12,7 @@ Open Ultron
 Open Ultron ("OpenUltron")
 Copyright 2026 Nitish (https://github.com/codeWithNitish01)
 https://github.com/codeWithNitish01/OpenUltron
-Friday is based on commit 62a4d63 ("style: ruff format the voice check size
+Ved is based on commit 62a4d63 ("style: ruff format the voice check size
 guards (#44)").
 
 Open Ultron is itself a derivative work based on OpenJarvis
@@ -30,30 +31,30 @@ Caia Costello, Chuan Li, Christopher Re and Azalia Mirhoseini.
 Paper: "OpenJarvis: Personal AI, On Personal Devices", arXiv:2605.17172.
 
 ----------------------------------------------------------------------------
-Modifications made for Friday (Apache-2.0, section 4(b))
+Modifications made for Ved (Apache-2.0, section 4(b))
 ----------------------------------------------------------------------------
-Friday differs from Open Ultron in these ways (the git history shows every
+Ved differs from Open Ultron in these ways (the git history shows every
 change; the first commit is the unmodified Open Ultron snapshot):
 
-  * Renamed the user-facing product from "Ultron" to "Friday": web UI titles,
+  * Renamed the user-facing product from "Ultron" to "Ved": web UI titles,
     PWA manifest, voice prompts, CLI banner text, documentation. Internal
     module names (the "ultron" Python package, "ultron" CLI, "ultron-free"
     OmniRoute combo, OPENJARVIS_* and ULTRON_* environment variables, the
     ~/.openjarvis data directory) are kept so existing behaviour is unchanged.
-    A "friday" command is added as an alias for "ultron".
-  * Added a configurable wake word, "Friday" by default (FRIDAY_WAKE_WORD for
+    A "ved" command is added as an alias for "ultron".
+  * Added a configurable wake word, "Ved" by default (VED_WAKE_WORD for
     the desktop listener, a Settings field in the web HUD): src/ultron/wake.py,
     frontend/src/lib/wakeWord.ts and their tests.
-  * Added single-command deployment: the "friday" launcher script,
+  * Added single-command deployment: the "ved" launcher script,
     docker-compose.yml (+ GPU and audio overrides), .env.example, a
     Makefile with "make up", and a Docker healthcheck / data volume.
-  * Made the Friday routes usable when served by the backend itself and behind
+  * Made the Ved routes usable when served by the backend itself and behind
     Docker: the served UI's origin is accepted by the CSRF check, and an
     opt-in ULTRON_ALLOWED_HOSTS list was added for a trusted reverse proxy.
   * Disabled Windows-only desktop control on other operating systems; it
     previously raised an error on Linux/macOS and broke every voice reply there.
   * Made the web HUD layout work on phone-sized screens.
-  * Renamed the Python distribution from "OpenJarvis" to "friday" (and
+  * Renamed the Python distribution from "OpenJarvis" to "ved" (and
     regenerated uv.lock accordingly).
   * Removed: the Tauri desktop shell (desktop/ and frontend/src-tauri/, including
     a 77 MB bundled Ollama binary and an updater that pointed at upstream
@@ -67,7 +68,7 @@ change; the first commit is the unmodified Open Ultron snapshot):
 The original copyright notices, the Apache-2.0 LICENSE and the attribution
 above are retained. The upstream CHANGELOG.md is kept as history.
 
-Friday is an independent project. It is not affiliated with or endorsed by the
+Ved is an independent project. It is not affiliated with or endorsed by the
 authors of Open Ultron, the OpenJarvis authors, or Stanford University.
 
 ----------------------------------------------------------------------------

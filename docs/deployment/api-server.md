@@ -1,6 +1,6 @@
 # API Server
 
-Friday includes an OpenAI-compatible API server built on FastAPI and uvicorn. It exposes chat completion, model listing, and health check endpoints, making it a drop-in replacement for the OpenAI API when working with local models.
+Ved includes an OpenAI-compatible API server built on FastAPI and uvicorn. It exposes chat completion, model listing, and health check endpoints, making it a drop-in replacement for the OpenAI API when working with local models.
 
 ## Starting the Server
 
@@ -19,7 +19,7 @@ ultron serve
 ```
 
 For a cloud-hosted example, see [Deploy on Render](render.md). Its free-tier
-Blueprint is intended for evaluation only because local Friday state is
+Blueprint is intended for evaluation only because local Ved state is
 ephemeral.
 
 The server reads defaults from `~/.openjarvis/config.toml` and auto-detects available engines and models. Override any option via CLI flags:
@@ -41,7 +41,7 @@ ultron serve --host 0.0.0.0 --port 8000 --engine ollama --model qwen3:8b --agent
 On startup, the server prints a summary:
 
 ```
-Starting Friday API server
+Starting Ved API server
   Engine: ollama
   Model:  qwen3:8b
   Agent:  orchestrator
@@ -220,7 +220,7 @@ Send a message to a specific channel.
 ```json
 {
   "target": "slack",
-  "message": "Hello from Friday!"
+  "message": "Hello from Ved!"
 }
 ```
 
@@ -482,7 +482,7 @@ The server also reads from other config sections at startup:
 
 ## Running Behind a Reverse Proxy
 
-For production deployments, run Friday behind a reverse proxy like Nginx or Caddy for TLS termination, rate limiting, and authentication.
+For production deployments, run Ved behind a reverse proxy like Nginx or Caddy for TLS termination, rate limiting, and authentication.
 
 ### Nginx
 

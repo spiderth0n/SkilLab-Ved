@@ -25,8 +25,8 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'Friday',
-        short_name: 'Friday',
+        name: 'Ved',
+        short_name: 'Ved',
         description: 'On-device AI assistant',
         theme_color: '#161618',
         background_color: '#161618',

@@ -1,4 +1,4 @@
-"""UltronAgent — routes channel messages (Telegram) through the Friday brain.
+"""UltronAgent — routes channel messages (Telegram) through the Ved brain.
 
 The brain adds Gmail (read + approval-gated send) and live data tools on top
 of the OmniRoute cloud combo; see ``ultron.server.ultron_brain``.

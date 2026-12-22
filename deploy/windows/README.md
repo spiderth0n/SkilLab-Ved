@@ -1,4 +1,4 @@
-# Friday on native Windows
+# Ved on native Windows
 
 Phase-1 of the native-Windows-support RFC (#298). Mirrors the Linux
 (`deploy/systemd/`) and macOS (`deploy/launchd/`) deployments — but for
@@ -18,7 +18,7 @@ What it does:
 2. Checks Python 3.11 – 3.13 (3.14 has no numpy wheels yet — see #432).
 3. Checks `git` on PATH.
 4. Installs `uv` (https://astral.sh/uv) if absent.
-5. Clones the Friday repository to `%LOCALAPPDATA%\Friday`
+5. Clones the Ved repository to `%LOCALAPPDATA%\Ved`
    (override with `$env:OPENJARVIS_HOME`).
 6. Runs `uv sync --extra desktop --group desktop-native` so the FastAPI server,
    speech backend, and native extension are importable.
@@ -52,7 +52,7 @@ If you skipped the prompt during install, you can register / inspect /
 remove the task with `ultron-service.ps1`:
 
 ```powershell
-$srv = "$env:LOCALAPPDATA\Friday\src\deploy\windows\ultron-service.ps1"
+$srv = "$env:LOCALAPPDATA\Ved\src\deploy\windows\ultron-service.ps1"
 
 # install (idempotent — replaces existing)
 powershell -ExecutionPolicy Bypass -File $srv install
@@ -103,7 +103,7 @@ powershell -ExecutionPolicy Bypass -File $srv install -ListenHost 0.0.0.0
 To pull the latest:
 
 ```powershell
-cd "$env:LOCALAPPDATA\Friday\src"
+cd "$env:LOCALAPPDATA\Ved\src"
 git pull --ff-only
 uv sync --extra desktop --group desktop-native
 ```
@@ -118,8 +118,8 @@ irm https://codeWithNitish01.github.io/OpenUltron/install.ps1 | iex
 ## Uninstall
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\Friday\src\deploy\windows\ultron-service.ps1" uninstall
-Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Friday"
+powershell -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\Ved\src\deploy\windows\ultron-service.ps1" uninstall
+Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Ved"
 ```
 
 Uninstalling does NOT remove `uv` (it's a separate tool — you may have

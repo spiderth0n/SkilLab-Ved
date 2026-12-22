@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# ── Friday: launch Claude via the cloud engine ────────────────────
+# ── Ved: launch Claude via the cloud engine ────────────────────
 # Claude is a proprietary Anthropic model with no public weights, so it
-# cannot be served by Ollama. This script routes through Friday's
+# cannot be served by Ollama. This script routes through Ved's
 # ``cloud`` engine, which speaks the Anthropic API directly.
 #
 # Usage:

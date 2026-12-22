@@ -64,7 +64,7 @@ Common examples:
 
 | Expression | Meaning |
 |------------|---------|
-| `0 9 * * 1-5` | 9 AM, Monday through Friday |
+| `0 9 * * 1-5` | 9 AM, Monday through Ved |
 | `0 6 * * *` | 6 AM every day |
 | `*/30 * * * *` | Every 30 minutes |
 | `0 9,17 * * *` | 9 AM and 5 PM daily |
@@ -185,7 +185,7 @@ The operative agent differs from other agents in that it maintains state across 
 
 - **Memory storage**: The agent uses the `memory_store` tool to save notes, summaries, and observations. These persist in the local SQLite database and are available in future runs.
 - **Context injection**: With `context_from_memory = true`, the agent automatically receives relevant context from previous runs when it starts a new session.
-- **Accumulated knowledge**: Over time, the agent builds a progressively richer understanding of your data. A Monday run can reference notes from the previous Friday.
+- **Accumulated knowledge**: Over time, the agent builds a progressively richer understanding of your data. A Monday run can reference notes from the previous Ved.
 - **All data stays local**: State is stored in `~/.openjarvis/` using the configured memory backend. Nothing leaves your machine.
 
 ## Troubleshooting

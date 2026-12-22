@@ -1,4 +1,4 @@
-"""Native persistent long-term memory for Friday.
+"""Native persistent long-term memory for Ved.
 
 This package provides the automatic memory service that extracts durable facts
 from conversations in the background and persists them across sessions. It is

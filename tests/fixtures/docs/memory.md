@@ -1,6 +1,6 @@
 # Memory and Retrieval
 
-Friday stores facts the agent has learned so it can retrieve them later.
+Ved stores facts the agent has learned so it can retrieve them later.
 
 ## Backends
 

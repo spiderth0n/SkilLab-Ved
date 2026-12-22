@@ -1,14 +1,14 @@
-# Linux only: pass the host's sound devices into the friday container.
+# Linux only: pass the host's sound devices into the ved container.
 #
 #   docker compose -f docker-compose.yml -f docker-compose.audio.yml up -d --build
-#   (or:  ./friday up --audio)
+#   (or:  ./ved up --audio)
 #
 # Only needed for features that open the host's sound card from inside the container.
 # The web UI's voice mode does NOT need it: the browser captures your microphone itself.
-# This does not work on Docker Desktop for Windows or macOS (no /dev/snd); run Friday
-# natively there (./friday up --native). Not tested on a real sound card.
+# This does not work on Docker Desktop for Windows or macOS (no /dev/snd); run Ved
+# natively there (./ved up --native). Not tested on a real sound card.
 services:
-  friday:
+  ved:
     devices:
       - /dev/snd:/dev/snd
     group_add:

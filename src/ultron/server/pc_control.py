@@ -1,4 +1,4 @@
-"""Friday PC control (Windows): open/close apps, system status, temp cleanup,
+"""Ved PC control (Windows): open/close apps, system status, temp cleanup,
 startup apps.
 
 Safety model (OWASP LLM06 "excessive agency"): read-only and low-risk actions
@@ -40,7 +40,7 @@ TOOLS = [
             "name": "open_website",
             "description": (
                 "Open a website in the USER'S OWN everyday browser just for them to look at, or search Google when given plain words. "
-                "If the user says 'your browser'/'Friday browser', or you will need to read, click, type or press keys "
+                "If the user says 'your browser'/'Ved browser', or you will need to read, click, type or press keys "
                 "(like F12) on the site, use browser_open instead."
             ),
             "parameters": {
@@ -104,7 +104,7 @@ TOOLS = [
 ]
 NAMES = {t["function"]["name"] for t in TOOLS}
 
-# Never offered for closing: killing these breaks Windows or Friday itself.
+# Never offered for closing: killing these breaks Windows or Ved itself.
 _PROTECTED = {
     "system",
     "registry",

@@ -1,6 +1,6 @@
-# Friday — Security & Data-Protection Assessment
+# Ved — Security & Data-Protection Assessment
 
-_Method: security checklists — 02 Vulnerability Scanning, 09 Web Application Security (OWASP Top 10), 16 AI/LLM Security (OWASP LLM Top 10 — 2025), 19 GRC & Data Protection — plus `nuclei` (local endpoints) and `npm audit`. Target: the author's own application (authorized). Scope: the Friday stack on `127.0.0.1` and this source tree._
+_Method: security checklists — 02 Vulnerability Scanning, 09 Web Application Security (OWASP Top 10), 16 AI/LLM Security (OWASP LLM Top 10 — 2025), 19 GRC & Data Protection — plus `nuclei` (local endpoints) and `npm audit`. Target: the author's own application (authorized). Scope: the Ved stack on `127.0.0.1` and this source tree._
 
 ## Verdict
 
@@ -48,7 +48,7 @@ _Method: security checklists — 02 Vulnerability Scanning, 09 Web Application S
 
 ## 3. AI / LLM security — OWASP LLM Top 10 2025 (skill 16)
 
-Friday is an LLM agent with tools, so this is the most load-bearing section.
+Ved is an LLM agent with tools, so this is the most load-bearing section.
 
 | ID | Risk | Posture |
 |---|---|---|
@@ -86,7 +86,7 @@ Pre-publish secret scan of every tracked file:
 - **`pip-audit`** (1,700+ locked backend deps): 2 packages flagged.
   - `setuptools 80.10.2` (PYSEC-2026-3447, GHSA-xmj3-9gf7-h52w): affects building sdists and installing malicious wheels. Build-time only; not reachable from the running app. Fix: bump to ≥ 84.1.0 once dependents drop `pkg_resources`.
   - `diskcache 5.6.3` (PYSEC-2026-2447): pickle-based cache. Only exploitable by someone who can already write to the local cache directory. No upstream fix yet.
-- **`bandit`** (medium+ severity, medium+ confidence): 0 findings in the Friday assistant modules (`ultron_*`, `assistant_tools`, `pc_control`, `browser_control`, `desktop_control`, `bugbounty`, `ultron_voice`). The upstream framework hits are expected patterns: `exec` inside the sandboxed REPL and eval scorers, Hugging Face downloads without a pinned revision (research/eval code), and SQL built from fixed column lists.
+- **`bandit`** (medium+ severity, medium+ confidence): 0 findings in the Ved assistant modules (`ultron_*`, `assistant_tools`, `pc_control`, `browser_control`, `desktop_control`, `bugbounty`, `ultron_voice`). The upstream framework hits are expected patterns: `exec` inside the sandboxed REPL and eval scorers, Hugging Face downloads without a pinned revision (research/eval code), and SQL built from fixed column lists.
 - **`nuclei`** vs `127.0.0.1:8000` / `:5173`: **0 critical/high/medium/low**, 12 informational (exposed `/docs`, `/redoc`, `/openapi.json`; missing security headers; tech fingerprinting).
 
 ---

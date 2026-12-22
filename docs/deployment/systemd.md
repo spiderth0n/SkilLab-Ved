@@ -1,12 +1,12 @@
 # systemd Service (Linux)
 
-Friday includes a systemd unit file for running the API server as a managed background service on Linux. This provides automatic startup on boot, crash recovery, and integration with standard Linux service management tools.
+Ved includes a systemd unit file for running the API server as a managed background service on Linux. This provides automatic startup on boot, crash recovery, and integration with standard Linux service management tools.
 
 ## Prerequisites
 
 Before installing the service, ensure that:
 
-1. Friday is installed in a virtual environment at `/opt/openjarvis/.venv` (or adjust paths accordingly).
+1. Ved is installed in a virtual environment at `/opt/openjarvis/.venv` (or adjust paths accordingly).
 2. A dedicated `openjarvis` system user exists (recommended for security).
 3. An inference engine (such as Ollama) is running and accessible.
 
@@ -15,8 +15,8 @@ Create the user and installation directory:
 ```bash
 sudo useradd --system --create-home --home-dir /opt/openjarvis openjarvis
 sudo -u openjarvis python3 -m venv /opt/openjarvis/.venv
-sudo -u openjarvis git clone https://github.com/codeWithNitish01/OpenUltron.git /opt/openjarvis/Friday
-cd /opt/openjarvis/Friday && sudo -u openjarvis uv sync --extra server
+sudo -u openjarvis git clone https://github.com/codeWithNitish01/OpenUltron.git /opt/openjarvis/Ved
+cd /opt/openjarvis/Ved && sudo -u openjarvis uv sync --extra server
 ```
 
 ## Installing the Service
@@ -56,7 +56,7 @@ The provided unit file at `deploy/systemd/openjarvis.service`:
 
 ```ini
 [Unit]
-Description=Friday API Server
+Description=Ved API Server
 After=network.target
 
 [Service]
@@ -76,7 +76,7 @@ WantedBy=multi-user.target
 
 | Directive     | Value              | Description                                                                 |
 |---------------|--------------------|-----------------------------------------------------------------------------|
-| `Description` | `Friday API Server` | Human-readable name shown in `systemctl status` and logs.              |
+| `Description` | `Ved API Server` | Human-readable name shown in `systemctl status` and logs.              |
 | `After`       | `network.target`   | Delays startup until the network stack is available, since the server binds to a network socket and may need to reach a remote engine. |
 
 ### `[Service]` Section
@@ -85,11 +85,11 @@ WantedBy=multi-user.target
 |--------------------|--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
 | `Type`             | `simple`                                                           | The process started by `ExecStart` is the main service process. systemd considers the service started immediately. |
 | `User`             | `openjarvis`                                                       | Runs the server as the `openjarvis` user rather than root, limiting the blast radius of any security issue. |
-| `WorkingDirectory` | `/opt/openjarvis`                                                  | Sets the working directory for the process. This is where Friday looks for local files and writes data. |
+| `WorkingDirectory` | `/opt/openjarvis`                                                  | Sets the working directory for the process. This is where Ved looks for local files and writes data. |
 | `ExecStart`        | `/opt/openjarvis/.venv/bin/ultron serve --host 0.0.0.0 --port 8000` | The command to start the server. Uses the full path to the `ultron` binary inside the virtual environment. |
 | `Restart`          | `on-failure`                                                       | Automatically restarts the service if it exits with a non-zero exit code. Does not restart on clean shutdown (`systemctl stop`). |
 | `RestartSec`       | `5`                                                                | Waits 5 seconds before attempting a restart, preventing rapid restart loops if the service crashes immediately on startup. |
-| `Environment`      | `HOME=/opt/openjarvis`                                             | Sets the `HOME` environment variable so Friday finds its configuration at `~/.openjarvis/config.toml` (resolving to `/opt/openjarvis/.openjarvis/config.toml`). |
+| `Environment`      | `HOME=/opt/openjarvis`                                             | Sets the `HOME` environment variable so Ved finds its configuration at `~/.openjarvis/config.toml` (resolving to `/opt/openjarvis/.openjarvis/config.toml`). |
 
 ### `[Install]` Section
 
@@ -161,7 +161,7 @@ The server reads `~/.openjarvis/config.toml` on startup, where `~` resolves from
 
 ## Viewing Logs
 
-Friday logs are captured by journald. View them with `journalctl`:
+Ved logs are captured by journald. View them with `journalctl`:
 
 ```bash
 # View all logs for the service
@@ -207,7 +207,7 @@ sudo systemctl status openjarvis
 Example output:
 
 ```
-● openjarvis.service - Friday API Server
+● openjarvis.service - Ved API Server
      Loaded: loaded (/etc/systemd/system/openjarvis.service; enabled; preset: enabled)
      Active: active (running) since Fri 2026-02-21 10:00:00 UTC; 2h ago
    Main PID: 12345 (ultron)
@@ -239,19 +239,19 @@ sudo systemctl restart openjarvis
 
 ## Running Alongside Ollama
 
-If Ollama is also managed via systemd, you can add an ordering dependency so the Friday service waits for Ollama to start:
+If Ollama is also managed via systemd, you can add an ordering dependency so the Ved service waits for Ollama to start:
 
 ```ini
 [Unit]
-Description=Friday API Server
+Description=Ved API Server
 After=network.target ollama.service
 Requires=ollama.service
 ```
 
 | Directive  | Description                                                              |
 |------------|--------------------------------------------------------------------------|
-| `After`    | Ensures Friday starts after Ollama.                                  |
-| `Requires` | If Ollama fails to start, Friday will not start either.              |
+| `After`    | Ensures Ved starts after Ollama.                                  |
+| `Requires` | If Ollama fails to start, Ved will not start either.              |
 
 !!! note
-    Use `Wants` instead of `Requires` if you want Friday to start even when Ollama is unavailable (for example, if you plan to start Ollama manually later).
+    Use `Wants` instead of `Requires` if you want Ved to start even when Ollama is unavailable (for example, if you plan to start Ollama manually later).

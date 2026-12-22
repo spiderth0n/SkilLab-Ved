@@ -1,11 +1,11 @@
-// The wake word is configurable in Settings (default "Friday"). Speech-to-text often
+// The wake word is configurable in Settings (default "Ved"). Speech-to-text often
 // mishears short names, so the default word also accepts the usual spellings.
 // Keep this table in step with src/ultron/wake.py (the desktop app's copy).
 
-export const DEFAULT_WAKE_WORD = 'Friday';
+export const DEFAULT_WAKE_WORD = 'Ved';
 
 const ALIASES: Record<string, string[]> = {
-  friday: ['fridays', 'fry day', 'fri day', 'fry-day', 'friyay', 'fridae', 'fridy', 'freyday', 'fraiday'],
+  ved: ['veds', 'vedd', 'veed', 'wade'],
 };
 
 const escapeRegex = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

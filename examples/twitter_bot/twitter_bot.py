@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Friday Twitter Bot — @UltronAI reactive mention handler.
+"""Ved Twitter Bot — @UltronAI reactive mention handler.
 
 Listens for @mentions and responds: answers questions, creates GitHub issues
 for bugs/feature requests, acknowledges praise, ignores spam. Like @grok.
@@ -96,7 +96,7 @@ DEMO_TWEETS = [
 #     honest deferral.
 #
 # Threshold rationale: see tests/tools/storage/test_dense.py. With
-# nomic-embed-text on the Friday fixture corpus, relevant queries
+# nomic-embed-text on the Ved fixture corpus, relevant queries
 # top-1 scored 0.50-0.74 (median 0.68) and off-topic scored 0.40-0.51
 # (median 0.47). 0.55 biases toward deferral on borderline queries —
 # safer for public Twitter than grounding on a weak match.
@@ -524,7 +524,7 @@ def _run_demo(model: str, engine_key: str) -> None:
         )
         sys.exit(1)
 
-    click.echo("Friday Twitter Bot — Demo Mode (reactive only)")
+    click.echo("Ved Twitter Bot — Demo Mode (reactive only)")
     click.echo(f"Model: {model}  |  Engine: {engine_key}")
     click.echo("=" * 60)
 
@@ -532,7 +532,7 @@ def _run_demo(model: str, engine_key: str) -> None:
         j = Ultron(model=model, engine_key=engine_key)
     except Exception as exc:
         click.echo(
-            f"Error: could not initialize Friday — {exc}\n\n"
+            f"Error: could not initialize Ved — {exc}\n\n"
             "Make sure your engine is running. For Ollama:\n"
             "  ollama serve\n"
             "  ollama pull qwen3:32b\n\n"
@@ -793,14 +793,14 @@ def _run_live(
         sys.exit(1)
 
     mode_label = "Dry-Run" if dry_run else "Live"
-    click.echo(f"Friday Twitter Bot — {mode_label} Mode")
+    click.echo(f"Ved Twitter Bot — {mode_label} Mode")
     click.echo(f"Model: {model}  |  Engine: {engine_key}")
     click.echo("=" * 60)
 
     try:
         j = Ultron(model=model, engine_key=engine_key)
     except Exception as exc:
-        click.echo(f"Error: could not initialize Friday — {exc}", err=True)
+        click.echo(f"Error: could not initialize Ved — {exc}", err=True)
         sys.exit(1)
 
     click.echo("Building dense retrieval index from README + docs/...")
@@ -1027,7 +1027,7 @@ def main(
     dry_run: bool,
     index_docs: bool,
 ) -> None:
-    """Friday Twitter bot — reactive @UltronAI mention handler.
+    """Ved Twitter bot — reactive @UltronAI mention handler.
 
     Polls for @mentions, classifies them (question, bug, feature request,
     praise, spam), and responds appropriately — including creating GitHub

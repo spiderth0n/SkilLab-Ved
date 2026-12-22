@@ -1,7 +1,7 @@
 # Pearl Tooling
 
 This directory holds standalone Pearl ecosystem utilities that are useful during
-model enablement or validation but are not part of the Friday runtime.
+model enablement or validation but are not part of the Ved runtime.
 
 - `model_converter.py` creates experimental Pearl-compatible staging
   checkpoints from raw Hugging Face safetensors models.

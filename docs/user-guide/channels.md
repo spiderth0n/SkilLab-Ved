@@ -1,6 +1,6 @@
 # Channels
 
-The channels module lets Friday send and receive messages through external messaging platforms. Each platform has a dedicated channel implementation that connects directly to the platform's API -- there is no intermediate gateway.
+The channels module lets Ved send and receive messages through external messaging platforms. Each platform has a dedicated channel implementation that connects directly to the platform's API -- there is no intermediate gateway.
 
 !!! note "Channels are disabled by default"
     The `[channel]` config section defaults to `enabled = false`. You must set `enabled = true` and configure platform-specific credentials before channel features become active.
@@ -339,7 +339,7 @@ print(f"Available channels: {channels}")
 
 # Send a message
 if channels:
-    channel.send(channels[0], "Hello from Friday!")
+    channel.send(channels[0], "Hello from Ved!")
 
 # Wait for incoming messages
 time.sleep(10)
@@ -357,12 +357,12 @@ print(f"Total messages received: {len(received_messages)}")
 ### How It Works
 
 ```
-Your phone  ──text──▶  SendBlue  ──webhook──▶  ngrok tunnel  ──▶  Friday
+Your phone  ──text──▶  SendBlue  ──webhook──▶  ngrok tunnel  ──▶  Ved
                                                                        │
 Your phone  ◀──iMessage──  SendBlue  ◀──API call──  DeepResearch agent ◀┘
 ```
 
-When someone texts the SendBlue number, SendBlue POSTs the message to your webhook. Friday sends an immediate "Message received!" acknowledgment, runs the DeepResearch agent, and sends the response back via iMessage.
+When someone texts the SendBlue number, SendBlue POSTs the message to your webhook. Ved sends an immediate "Message received!" acknowledgment, runs the DeepResearch agent, and sends the response back via iMessage.
 
 ### Setup (Browser UI)
 
@@ -378,7 +378,7 @@ The easiest way is through the Agents UI:
 
 ### Tunnel Setup (Required)
 
-Since Friday runs locally, you need a tunnel so SendBlue can reach your webhook:
+Since Ved runs locally, you need a tunnel so SendBlue can reach your webhook:
 
 ```bash
 # Install ngrok (one time)
@@ -426,7 +426,7 @@ channel = SendBlueChannel(
 channel.connect()
 
 # Send a message
-ok = channel.send("+15551234567", "Hello from Friday!")
+ok = channel.send("+15551234567", "Hello from Ved!")
 ```
 
 ### Webhook Endpoint
@@ -469,7 +469,7 @@ export SENDBLUE_FROM_NUMBER="+16452468235"
 ultron channel status --channel-type sendblue
 
 # Send a message
-ultron channel send sendblue "+15551234567" "Hello from Friday!"
+ultron channel send sendblue "+15551234567" "Hello from Ved!"
 ```
 
 ### Server Restart Behavior
@@ -541,7 +541,7 @@ If `ready` is `false`, the Messaging tab shows a "Disconnected" badge with a "Re
 from ultron.channels.whatsapp_baileys import WhatsAppBaileysChannel
 
 channel = WhatsAppBaileysChannel(
-    assistant_name="Friday",           # (1)!
+    assistant_name="Ved",           # (1)!
     assistant_has_own_number=False,    # (2)!
 )
 channel.connect()  # spawns the Node.js bridge subprocess
@@ -582,7 +582,7 @@ Messages are addressed by WhatsApp **JID** (Jabber ID) -- the canonical identifi
 
 ok = channel.send(
     "15551234567@s.whatsapp.net",      # JID of the recipient
-    "Hello from Friday!",
+    "Hello from Ved!",
 )
 
 if not ok:
@@ -601,7 +601,7 @@ channel.disconnect()
 | Parameter                  | Type       | Default     | Description                                            |
 |----------------------------|------------|-------------|--------------------------------------------------------|
 | `auth_dir`                 | `str`      | `~/.openjarvis/whatsapp_baileys_bridge/auth` | Baileys auth state directory |
-| `assistant_name`           | `str`      | `"Friday"`  | Display name for the assistant                         |
+| `assistant_name`           | `str`      | `"Ved"`  | Display name for the assistant                         |
 | `assistant_has_own_number` | `bool`     | `False`     | Whether the assistant has a dedicated WhatsApp number  |
 | `bus`                      | `EventBus` | `None`      | Event bus for publishing channel events                |
 
@@ -632,7 +632,7 @@ WhatsApp Baileys channel settings live in the `[channel.whatsapp_baileys]` subse
 ```toml title="~/.openjarvis/config.toml"
 [channel.whatsapp_baileys]
 auth_dir = "/home/user/.openjarvis/whatsapp_baileys_bridge/auth"
-assistant_name = "Friday"
+assistant_name = "Ved"
 assistant_has_own_number = false
 ```
 

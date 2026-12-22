@@ -1,7 +1,7 @@
-"""ToolTranslator — translate external tool names to Friday equivalents.
+"""ToolTranslator — translate external tool names to Ved equivalents.
 
 External skill libraries (Hermes Agent, OpenClaw) reference tools by Claude
-Code's standard tool names (Bash, Read, Write, etc.).  Friday uses
+Code's standard tool names (Bash, Read, Write, etc.).  Ved uses
 different names (shell_exec, file_read, file_write).  This module translates
 those references in skill markdown bodies and ``allowed-tools`` fields.
 
@@ -15,7 +15,7 @@ import re
 from typing import Dict, List, Tuple
 
 # ---------------------------------------------------------------------------
-# Translation table — external name → Friday name
+# Translation table — external name → Ved name
 # ---------------------------------------------------------------------------
 
 TOOL_TRANSLATION: Dict[str, str] = {

@@ -13,7 +13,7 @@ COMPARISON_HTML = """\
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Friday — Cost Comparison</title>
+<title>Ved — Cost Comparison</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
@@ -184,7 +184,7 @@ COMPARISON_HTML = """\
 <body>
 
 <div class="header">
-  <h1><span>Friday</span> Cost Comparison</h1>
+  <h1><span>Ved</span> Cost Comparison</h1>
   <div class="nav">
     <a href="/dashboard">Dashboard</a>
     <a href="/comparison">Comparison</a>
@@ -199,7 +199,7 @@ COMPARISON_HTML = """\
     <div class="annual" id="hero-annual">$0</div>
     <div class="annual-label">estimated annual savings vs cloud APIs</div>
     <div class="sub">
-      Friday runs models on your own hardware. Every inference call that would
+      Ved runs models on your own hardware. Every inference call that would
       cost money on a cloud API is completely free when running locally.
     </div>
   </div>
@@ -214,7 +214,7 @@ COMPARISON_HTML = """\
       <thead>
         <tr>
           <th></th>
-          <th>Friday (Local)</th>
+          <th>Ved (Local)</th>
           <th>GPT-5.6 Sol</th>
           <th>Claude Fable 5</th>
           <th>Gemini 3.1 Pro</th>
@@ -257,7 +257,7 @@ COMPARISON_HTML = """\
     </div>
     <div class="calc-results">
       <div class="calc-card free">
-        <div class="cc-label">Friday</div>
+        <div class="cc-label">Ved</div>
         <div class="cc-value">$0.00/mo</div>
       </div>
       <div class="calc-card cloud">
@@ -278,11 +278,11 @@ COMPARISON_HTML = """\
   <!-- CTA -->
   <div class="cta">
     <h3>Start Saving Today</h3>
-    <div class="cta-sub">Install Friday and run AI locally
+    <div class="cta-sub">Install Ved and run AI locally
       with zero API costs.</div>
     <div class="code-block">
-      <code>git clone https://github.com/spiderth0n/Friday.git
-&& cd Friday && uv sync</code>
+      <code>git clone https://github.com/spiderth0n/SkilLab-Ved.git
+&& cd Ved && uv sync</code>
       <button class="copy-btn" id="copy-btn">Copy</button>
     </div>
   </div>
@@ -425,7 +425,7 @@ tpcSlider.addEventListener('input', updateCalc);
 // -- Copy button --
 document.getElementById('copy-btn').addEventListener('click', () => {
   const cmd = 'git clone https://github.com/spiderth0n/'
-    + 'Friday.git && cd Friday && uv sync';
+    + 'Ved.git && cd Ved && uv sync';
   navigator.clipboard.writeText(cmd).then(() => {
     const btn = document.getElementById('copy-btn');
     btn.textContent = 'Copied!';

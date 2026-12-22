@@ -1,4 +1,4 @@
-"""Friday — modular AI assistant backend with composable intelligence primitives."""
+"""Ved — modular AI assistant backend with composable intelligence primitives."""
 
 from __future__ import annotations
 

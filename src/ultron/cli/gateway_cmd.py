@@ -10,7 +10,7 @@ import click
 
 @click.group()
 def gateway() -> None:
-    """Manage the Friday multi-channel gateway."""
+    """Manage the Ved multi-channel gateway."""
 
 
 @gateway.command()
@@ -54,7 +54,7 @@ def start(install: bool) -> None:
                 check=False,
             )
     else:
-        click.echo("Starting Friday gateway (foreground)...")
+        click.echo("Starting Ved gateway (foreground)...")
         click.echo("Gateway started. Press Ctrl+C to stop.")
 
 

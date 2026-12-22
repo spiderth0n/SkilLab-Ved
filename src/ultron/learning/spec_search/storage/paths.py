@@ -1,9 +1,9 @@
 """Filesystem path resolution for the spec-search subsystem.
 
 The keystone of artifact isolation (spec §11): the resolved spec-search root
-must NEVER be inside the Friday source tree. ``resolve_spec_search_root``
+must NEVER be inside the Ved source tree. ``resolve_spec_search_root``
 walks up from this module's ``__file__`` looking for a ``pyproject.toml`` that
-identifies the Friday source root, then refuses to operate if the resolved
+identifies the Ved source root, then refuses to operate if the resolved
 root is inside it. Defense in depth — if a user accidentally points
 ``OPENJARVIS_HOME`` at the repo, the system fails loudly instead of silently
 writing artifacts into the working tree.
@@ -29,9 +29,9 @@ __all__ = [
 
 
 def _find_source_root() -> Path | None:
-    """Walk upward from this module to find the Friday source root.
+    """Walk upward from this module to find the Ved source root.
 
-    Returns the directory containing the Friday ``pyproject.toml``, or
+    Returns the directory containing the Ved ``pyproject.toml``, or
     ``None`` if no such file is found (e.g. when running from an installed
     wheel rather than a source checkout).
     """
@@ -44,14 +44,15 @@ def _find_source_root() -> Path | None:
             except OSError:
                 continue
             if any(
-                f'name = "{n}"' in content.lower() for n in ("openjarvis", "friday")
+                f'name = "{n}"' in content.lower()
+                for n in ("openjarvis", "ved", "friday")
             ):
                 return candidate
     return None
 
 
 def _resolve_openjarvis_home() -> Path:
-    """Resolve the Friday home directory via the unified core resolver.
+    """Resolve the Ved home directory via the unified core resolver.
 
     Delegates to ``get_config_dir`` so spec-search honors the same env-aware
     resolution (OPENJARVIS_HOME and XDG) as the rest of the framework.
@@ -64,7 +65,7 @@ def resolve_spec_search_root() -> Path:
 
     The root is ``$OPENJARVIS_HOME/learning`` (or ``~/.openjarvis/learning``
     by default). Raises ``ConfigurationError`` if the resolved path lies
-    inside the Friday source tree, to prevent dev artifacts from leaking
+    inside the Ved source tree, to prevent dev artifacts from leaking
     into the repo.
     """
     home = _resolve_openjarvis_home()
@@ -78,7 +79,7 @@ def resolve_spec_search_root() -> Path:
             raise ConfigurationError(
                 f"OPENJARVIS_HOME ({home}) is inside the source tree "
                 f"({source_root}). Spec search refuses to write runtime "
-                "artifacts inside the Friday repo. Set OPENJARVIS_HOME "
+                "artifacts inside the Ved repo. Set OPENJARVIS_HOME "
                 "to a directory outside the repo (default: ~/.openjarvis)."
             )
     return home / "learning"

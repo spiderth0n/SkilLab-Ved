@@ -1,5 +1,5 @@
 /**
- * Friday WhatsApp Baileys Bridge
+ * Ved WhatsApp Baileys Bridge
  *
  * JSON-line protocol on stdio:
  *

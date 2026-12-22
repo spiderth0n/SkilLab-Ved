@@ -1,11 +1,11 @@
 ---
 title: Code Snippets
-description: Copy-paste patterns for common Friday tasks
+description: Copy-paste patterns for common Ved tasks
 ---
 
 # Code Snippets
 
-Ready-to-use patterns for the most common Friday tasks. Each snippet is self-contained and copy-pasteable.
+Ready-to-use patterns for the most common Ved tasks. Each snippet is self-contained and copy-pasteable.
 
 ## Ask a Question (3 lines)
 

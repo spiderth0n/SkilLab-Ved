@@ -3,9 +3,9 @@ requires = ["hatchling", "hatch-vcs"]
 build-backend = "hatchling.build"
 
 [project]
-name = "friday"
+name = "ved"
 dynamic = ["version"]
-description = "Friday: a self-hosted voice AI assistant (a derivative of Open Ultron, itself built on Stanford OpenJarvis)"
+description = "Ved: a self-hosted voice AI assistant (a derivative of Open Ultron, itself built on Stanford OpenJarvis)"
 readme = "README.md"
 # Upper bound: numpy 2.2.x (pinned transitively via datasets/pandas) ships no
 # cp314 Windows wheel, so under Python 3.14 uv would compile numpy from source
@@ -14,7 +14,7 @@ readme = "README.md"
 requires-python = ">=3.11,<3.14"
 license = {text = "Apache-2.0"}
 authors = [
-    {name = "Friday contributors"},
+    {name = "Ved contributors"},
     {name = "Nitish (Open Ultron)"},
     {name = "The OpenJarvis Authors (Stanford Hazy Research)"},
 ]
@@ -230,7 +230,8 @@ docs = [
 
 
 [project.scripts]
-friday = "ultron.cli:main"
+ved = "ultron.cli:main"
+friday = "ultron.cli:main"  # deprecated alias
 ultron = "ultron.cli:main"
 openjarvis-eval = "ultron.evals.cli:main"
 

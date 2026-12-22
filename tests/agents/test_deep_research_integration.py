@@ -79,7 +79,7 @@ _K8S_DOCS = [
         content=(
             "Meeting notes: Sarah presented the Kubernetes migration plan."
             " Action items: Mike to run cost analysis, team to review"
-            " proposal doc by Friday."
+            " proposal doc by Ved."
         ),
         title="Infra meeting notes",
         author="sarah",

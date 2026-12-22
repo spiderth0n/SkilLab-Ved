@@ -1,20 +1,20 @@
 .PHONY: up down logs status doctor setup build frontend test lint format
 
-# One command to run Friday: Docker if available, else natively. See README.md.
+# One command to run Ved: Docker if available, else natively. See README.md.
 up:
-	./friday up
+	./ved up
 
 down:
-	./friday down
+	./ved down
 
 logs:
-	./friday logs
+	./ved logs
 
 status:
-	./friday status
+	./ved status
 
 doctor:
-	./friday doctor
+	./ved doctor
 
 # --- development; mirrors .github/workflows/ci.yml so `make test` matches CI ---
 setup:

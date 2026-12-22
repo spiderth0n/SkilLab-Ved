@@ -1,9 +1,9 @@
-"""TauBench task environment — native Friday agent in tau2 simulation.
+"""TauBench task environment — native Ved agent in tau2 simulation.
 
-Plugs Friday's inference engine into tau2-bench's orchestrator as a
+Plugs Ved's inference engine into tau2-bench's orchestrator as a
 ``HalfDuplexAgent``, so the multi-turn conversation loop, user simulator,
 domain tools, database, and evaluation all come from tau2-bench while the
-agent's LLM calls go through Friday.
+agent's LLM calls go through Ved.
 """
 
 from __future__ import annotations
@@ -26,7 +26,7 @@ LOGGER = logging.getLogger(__name__)
 def _tau2_to_oj_messages(
     tau2_messages: list,
 ) -> list:
-    """Convert tau2 Message objects to Friday Message objects."""
+    """Convert tau2 Message objects to Ved Message objects."""
     from ultron.core.types import Message, Role
     from ultron.core.types import ToolCall as OJToolCall
 
@@ -88,7 +88,7 @@ def _strip_think_tags(text: str) -> str:
 
 
 def _oj_result_to_tau2_msg(result: dict):
-    """Convert Friday engine.generate() result to a tau2 AssistantMessage."""
+    """Convert Ved engine.generate() result to a tau2 AssistantMessage."""
     from tau2.data_model.message import AssistantMessage, ToolCall
 
     raw_tool_calls = result.get("tool_calls", [])
@@ -120,12 +120,12 @@ def _oj_result_to_tau2_msg(result: dict):
 
 
 # ---------------------------------------------------------------------------
-# Friday-powered tau2 agent
+# Ved-powered tau2 agent
 # ---------------------------------------------------------------------------
 
 
 class UltronHalfDuplexAgent:
-    """A tau2 HalfDuplexAgent backed by Friday's inference engine.
+    """A tau2 HalfDuplexAgent backed by Ved's inference engine.
 
     Replaces tau2's built-in LLMAgent while keeping the same interface
     so the Orchestrator, UserSimulator, and evaluation work unchanged.
@@ -178,7 +178,7 @@ class UltronHalfDuplexAgent:
         elif message is not None:
             state.messages.append(message)
 
-        # Convert to Friday format
+        # Convert to Ved format
         oj_messages = _tau2_to_oj_messages(
             state.system_messages + state.messages,
         )
@@ -186,7 +186,7 @@ class UltronHalfDuplexAgent:
         # Build OpenAI tool schemas from tau2 tools
         openai_tools = [t.openai_schema for t in self.tools]
 
-        # Call Friday engine
+        # Call Ved engine
         gen_kwargs: dict = {
             "model": self._model,
             "temperature": self._temperature,
@@ -236,7 +236,7 @@ class UltronHalfDuplexAgent:
 class TauBenchTaskEnv:
     """Per-task environment for TauBench evaluation.
 
-    Creates a Friday-powered agent, plugs it into tau2's orchestrator,
+    Creates a Ved-powered agent, plugs it into tau2's orchestrator,
     runs the simulation, and stores results in record.metadata for the scorer.
     """
 
@@ -270,7 +270,7 @@ class TauBenchTaskEnv:
         self._system = None
 
     def __enter__(self) -> TauBenchTaskEnv:
-        # Build Friday system for engine access
+        # Build Ved system for engine access
         from ultron.system import SystemBuilder
 
         builder = SystemBuilder()

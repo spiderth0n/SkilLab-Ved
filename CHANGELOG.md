@@ -1,12 +1,12 @@
 # Changelog
 
-## Friday (fork of Open Ultron 62a4d63)
+## Ved (fork of Open Ultron 62a4d63)
 
 Everything below this heading is the history of the upstream projects (Open Ultron and
-OpenJarvis). Friday's own changes are listed in [NOTICE](NOTICE) and visible in git.
+OpenJarvis). Ved's own changes are listed in [NOTICE](NOTICE) and visible in git.
 
-- Renamed the product to Friday; wake word "Friday" (configurable).
-- One-command deployment: `./friday up`, Docker Compose, `.env.example`.
+- Renamed the product to Ved; wake word "Ved" (configurable).
+- One-command deployment: `./ved up`, Docker Compose, `.env.example`.
 - Fixed: voice replies failed with a 500 on Linux/macOS because Windows-only desktop control was imported.
 - Responsive HUD layout for phones.
 

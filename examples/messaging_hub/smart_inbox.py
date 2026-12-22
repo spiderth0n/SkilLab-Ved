@@ -111,7 +111,7 @@ def _run_demo(model: str, engine_key: str) -> None:
         j = Ultron(model=model, engine_key=engine_key)
     except Exception as exc:
         click.echo(
-            f"Error: could not initialize Friday — {exc}\n\n"
+            f"Error: could not initialize Ved — {exc}\n\n"
             "Make sure your engine is running. For Ollama:\n"
             "  ollama serve\n"
             "  ollama pull qwen3:8b\n\n"

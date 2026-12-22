@@ -1,17 +1,17 @@
 ---
 title: Downloads
-description: Download the Friday desktop app, browser app, CLI, or Python SDK
+description: Download the Ved desktop app, browser app, CLI, or Python SDK
 ---
 
 # Downloads
 
-Friday runs entirely on your hardware. Choose the interface that fits your workflow.
+Ved runs entirely on your hardware. Choose the interface that fits your workflow.
 
 ---
 
 ## Desktop App
 
-The desktop app is a native window for the Friday chat UI. All inference and backend
+The desktop app is a native window for the Ved chat UI. All inference and backend
 processing happens on your local machine — the app connects to the backend you start locally.
 
 !!! info "Backend required"
@@ -25,12 +25,12 @@ processing happens on your local machine — the app connects to the backend you
 
 | Platform | Download | Notes |
 |----------|----------|-------|
-| macOS (Universal) | [:material-download: **Friday.dmg**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_universal.dmg) | Apple Silicon + Intel |
-| Windows (x64) | [:material-download: **Friday-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x64-setup.exe) | Windows 10+ |
-| Windows (ARM64) | [:material-download: **Friday-arm64-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_arm64-setup.exe) | Windows 11 on ARM |
-| Linux (DEB) | [:material-download: **Friday.deb**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.deb) | Ubuntu, Debian |
-| Linux (RPM) | [:material-download: **Friday.rpm**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x86_64.rpm) | Fedora, RHEL |
-| Linux (AppImage) | [:material-download: **Friday.AppImage**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.AppImage) | Any distro |
+| macOS (Universal) | [:material-download: **Ved.dmg**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_universal.dmg) | Apple Silicon + Intel |
+| Windows (x64) | [:material-download: **Ved-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x64-setup.exe) | Windows 10+ |
+| Windows (ARM64) | [:material-download: **Ved-arm64-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_arm64-setup.exe) | Windows 11 on ARM |
+| Linux (DEB) | [:material-download: **Ved.deb**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.deb) | Ubuntu, Debian |
+| Linux (RPM) | [:material-download: **Ved.rpm**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x86_64.rpm) | Fedora, RHEL |
+| Linux (AppImage) | [:material-download: **Ved.AppImage**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.AppImage) | Any distro |
 
 !!! tip "All releases"
     Browse all versions on the [GitHub Releases](https://github.com/codeWithNitish01/OpenUltron/releases) page.
@@ -38,18 +38,18 @@ processing happens on your local machine — the app connects to the backend you
 ### macOS: "app is damaged" fix
 
 macOS Gatekeeper quarantines apps downloaded from the internet that aren't notarized
-by Apple. If you see **"Friday is damaged and can't be opened"**, run this in
+by Apple. If you see **"Ved is damaged and can't be opened"**, run this in
 Terminal to clear the quarantine flag:
 
 ```bash
-xattr -cr /Applications/Friday.app
+xattr -cr /Applications/Ved.app
 ```
 
 Then open the app normally. If you installed from the DMG but haven't moved it to
 `/Applications` yet, point the command at wherever the `.app` bundle is:
 
 ```bash
-xattr -cr ~/Downloads/Friday.app
+xattr -cr ~/Downloads/Ved.app
 ```
 
 !!! note
@@ -149,7 +149,7 @@ Then open [http://localhost:5173](http://localhost:5173).
 
 ## CLI
 
-The command-line interface is the fastest way to interact with Friday
+The command-line interface is the fastest way to interact with Ved
 programmatically. Every feature is accessible from the terminal.
 
 ### Install
@@ -198,7 +198,7 @@ ultron chat
 
 ## Python SDK
 
-For programmatic access, the `Friday` class provides a high-level sync API.
+For programmatic access, the `Ved` class provides a high-level sync API.
 
 ### Install
 

@@ -1,6 +1,6 @@
 """Recipe loader — load and resolve TOML recipe files.
 
-Recipes are the universal composition format for Friday.  Each recipe
+Recipes are the universal composition format for Ved.  Each recipe
 specifies all five primitives (Intelligence, Engine, Agent, Tools, Learning)
 and carries a ``kind`` that determines its lifecycle:
 
@@ -88,10 +88,10 @@ class Recipe:
     # ------------------------------------------------------------------ #
 
     def to_builder_kwargs(self) -> Dict[str, Any]:
-        """Convert recipe fields to kwargs for SystemBuilder/Friday.
+        """Convert recipe fields to kwargs for SystemBuilder/Ved.
 
         Returns a dict with only the non-None fields, keyed to match
-        the SystemBuilder fluent API or Friday constructor parameters.
+        the SystemBuilder fluent API or Ved constructor parameters.
         """
         kwargs: Dict[str, Any] = {}
         if self.model is not None:

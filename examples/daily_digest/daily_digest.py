@@ -87,7 +87,7 @@ def main() -> None:
         j = Ultron(model=args.model, engine_key=args.engine)
     except Exception as exc:
         print(
-            f"Error: could not initialize Friday -- {exc}\n\n"
+            f"Error: could not initialize Ved -- {exc}\n\n"
             "Make sure an inference engine is running (e.g., ollama serve) "
             "and the openjarvis package is installed (uv sync).",
             file=sys.stderr,

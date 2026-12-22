@@ -3,7 +3,7 @@
 The task scheduler lets you run agent queries automatically on a schedule -- once at a future time, on a recurring interval, or via a cron expression. Scheduled tasks are persisted in SQLite so they survive process restarts, and execution is handled by a background daemon thread that polls for due tasks every 60 seconds.
 
 !!! note "Optional component"
-    The scheduler is a standalone module (`ultron.scheduler`). It is not wired into the default `Friday` / `UltronSystem` startup. You enable it explicitly via `SystemBuilder` or by starting the CLI daemon with `ultron scheduler start`.
+    The scheduler is a standalone module (`ultron.scheduler`). It is not wired into the default `Ved` / `UltronSystem` startup. You enable it explicitly via `SystemBuilder` or by starting the CLI daemon with `ultron scheduler start`.
 
 ---
 
@@ -13,7 +13,7 @@ The task scheduler lets you run agent queries automatically on a schedule -- onc
 |-----------------|------------------------------------|-----------------------------|-------------------------------------|
 | `once`          | ISO 8601 UTC datetime              | `"2026-03-01T09:00:00Z"`    | Run once at that timestamp          |
 | `interval`      | Seconds as a string                | `"3600"`                    | Run every hour, starting immediately |
-| `cron`          | Standard 5-field cron expression   | `"0 9 * * 1-5"`             | 09:00 UTC, Monday–Friday            |
+| `cron`          | Standard 5-field cron expression   | `"0 9 * * 1-5"`             | 09:00 UTC, Monday–Ved            |
 
 !!! tip "Cron support"
     Full cron expression support requires `croniter` (`uv pip install croniter`). Without it, the scheduler uses a minimal built-in parser that handles simple `minute hour * * *` patterns only.

@@ -1,4 +1,4 @@
-"""CLI for the Friday evaluation framework."""
+"""CLI for the Ved evaluation framework."""
 
 from __future__ import annotations
 
@@ -1185,7 +1185,7 @@ def _run_from_config(
 
 @click.group()
 def main():
-    """Friday Evaluation Framework."""
+    """Ved Evaluation Framework."""
 
 
 @main.command()

@@ -9,7 +9,7 @@ logger = logging.getLogger(__name__)
 
 
 class DashboardApp:
-    """Terminal dashboard for Friday monitoring.
+    """Terminal dashboard for Ved monitoring.
 
     Panels:
     - System status (engine health, model, memory backend)
@@ -55,9 +55,9 @@ class DashboardApp:
             )
 
         class UltronDashboard(App):
-            """Friday TUI Dashboard."""
+            """Ved TUI Dashboard."""
 
-            TITLE = "Friday Dashboard"
+            TITLE = "Ved Dashboard"
             CSS_PATH = None
             CSS = """
             Screen {

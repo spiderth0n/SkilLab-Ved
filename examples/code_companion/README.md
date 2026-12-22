@@ -1,11 +1,11 @@
 # Code Companion
 
-A set of developer-focused scripts that use Friday tool-using agents
+A set of developer-focused scripts that use Ved tool-using agents
 to automate common coding tasks: code review, debugging, and test generation.
 
 ## What This Demonstrates
 
-Each script wires up a `Friday` instance with the `native_react` (ReAct) agent
+Each script wires up a `Ved` instance with the `native_react` (ReAct) agent
 and a curated set of tools. The ReAct loop lets the agent reason step by step
 -- reading files, running commands, and thinking -- before producing a final
 structured answer. This is the same pattern you can adapt for any code
@@ -19,7 +19,7 @@ intelligence workflow.
 
 ## Prerequisites
 
-1. **Install Friday** (from the repo root):
+1. **Install Ved** (from the repo root):
 
    ```bash
    uv sync --extra dev

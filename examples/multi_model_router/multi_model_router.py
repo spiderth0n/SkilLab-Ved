@@ -20,7 +20,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(
         description=(
             "Route queries to the cheapest capable model "
-            "using Friday learning/routing."
+            "using Ved learning/routing."
         ),
     )
     parser.add_argument(
@@ -74,12 +74,12 @@ def main() -> None:
         )
         sys.exit(1)
 
-    # Initialize Friday to discover available models
+    # Initialize Ved to discover available models
     try:
         j = Ultron(engine_key=args.engine)
     except Exception as exc:
         print(
-            f"Error: could not initialize Friday -- {exc}\n\n"
+            f"Error: could not initialize Ved -- {exc}\n\n"
             "Make sure your engine is running. For Ollama:\n"
             "  ollama serve\n"
             "  ollama pull qwen3:8b\n\n"

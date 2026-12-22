@@ -1,4 +1,4 @@
-"""Benchmarking framework for Friday inference engines."""
+"""Benchmarking framework for Ved inference engines."""
 
 from __future__ import annotations
 
