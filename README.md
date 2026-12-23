@@ -12,6 +12,8 @@ Runs on your own machine with a local model (Ollama), or in Docker on a server. 
 > **Ved is a modified version of [Open Ultron](https://github.com/codeWithNitish01/OpenUltron) by codeWithNitish01, which is built on [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) from Stanford's Hazy Research.** It is renamed and repackaged as one deployable repo. It is not affiliated with or endorsed by either project. Licence and credits: [Licence and attribution](#licence-and-attribution), [NOTICE](NOTICE).
 >
 > **SkilLab-Ved** is copied from [Friday](https://github.com/spiderth0n/Friday) with its full history; the assistant is renamed from "Friday" to "Ved".
+>
+> *What I changed for SkilLab:* I copied Friday here with its full history and renamed the assistant to Ved, with "Ved" as the default wake word. I kept the old FRIDAY_* environment variables and the ./friday launcher as aliases. The Open Ultron and OpenJarvis credit above is unchanged.
 
 ## Run it
 
