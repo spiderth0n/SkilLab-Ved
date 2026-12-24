@@ -34,6 +34,16 @@ Other commands: `./ved down`, `./ved logs`, `./ved status`, `./ved doctor`. `mak
 
 The first start downloads a local model (default `qwen3.5:2b`, about 2 GB). The first answer after a start is slow while the model loads into memory.
 
+## The interview
+
+I added `ved interview` for people who have never used an AI. Ved asks about twenty short questions about how you work, and [SkilLab-RAID](https://github.com/spiderth0n/SkilLab-RAID) decides what to ask and when to stop. I kept Ved as the voice only: it gets one line at a time and never sees RAID's checklist or its confidence.
+
+```bash
+skillab-raid serve          # in one terminal
+ved interview               # typed answers
+ved interview --voice       # spoken; needs a microphone
+```
+
 ## Pick your mode
 
 | | **Desktop** (native) | **Server / headless** (Docker) |
