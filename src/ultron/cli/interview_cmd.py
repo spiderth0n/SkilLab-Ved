@@ -10,7 +10,7 @@ from rich.console import Console
 
 
 @click.command("interview")
-@click.option("--voice", is_flag=True, help="Speak the questions and listen to the answers.")
+@click.option("--voice", is_flag=True, help="Speak the questions, listen to the answers.")
 @click.option("--url", default="", help="RAID address (default http://127.0.0.1:8791).")
 def interview(voice: bool, url: str) -> None:
     """Answer about twenty questions so an assistant can work your way."""
