@@ -12,7 +12,10 @@ from rich.console import Console
 @click.command("interview")
 @click.option("--voice", is_flag=True, help="Speak and listen instead of typing.")
 @click.option("--url", default="", help="RAID address (default http://127.0.0.1:8791).")
-def interview(voice: bool, url: str) -> None:
+@click.option(
+    "--language", default="", help="Hold it in this language, for example Hindi."
+)
+def interview(voice: bool, url: str, language: str) -> None:
     """Answer about twenty questions so an assistant can work your way."""
     from ultron.speech.raid_interview import RaidClient, run_interview
 
@@ -38,7 +41,7 @@ def interview(voice: bool, url: str) -> None:
         return None if heard is _voice_chat.VOICE_EXIT else (heard or "")
 
     try:
-        run_interview(RaidClient(url).turn, say, listen)
+        run_interview(RaidClient(url, language=language).turn, say, listen)
     except (urllib.error.URLError, ValueError) as exc:
         raise click.ClickException(
             f"RAID did not answer ({exc}). Start it with: skillab-raid serve"

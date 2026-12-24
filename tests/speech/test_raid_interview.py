@@ -57,12 +57,18 @@ def test_client_talks_to_the_ved_door(monkeypatch):
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     monkeypatch.delenv("SKILLAB_RAID_KEY", raising=False)
     try:
-        reply = RaidClient(f"http://127.0.0.1:{srv.server_port}/").turn("hello", "s1")
+        url = f"http://127.0.0.1:{srv.server_port}/"
+        reply = RaidClient(url).turn("hello", "s1")
+        RaidClient(url, language="Hindi").turn("नमस्ते")
     finally:
         srv.shutdown()
         srv.server_close()
     assert reply["say"] == "hi"
-    assert got == [("/v1/ved/turn", {"text": "hello", "session_id": "s1"}, None)]
+    hindi = {"text": "नमस्ते", "session_id": None, "language": "Hindi"}
+    assert got == [
+        ("/v1/ved/turn", {"text": "hello", "session_id": "s1"}, None),
+        ("/v1/ved/turn", hindi, None),
+    ]
 
 
 def test_only_http_addresses():
