@@ -475,6 +475,9 @@ def create_app(
                     pass
 
     app.include_router(router)
+    from ultron.server.ved_language_routes import router as ved_language_router
+
+    app.include_router(ved_language_router)
     app.include_router(dashboard_router)
     app.include_router(comparison_router)
     app.include_router(create_connectors_router())

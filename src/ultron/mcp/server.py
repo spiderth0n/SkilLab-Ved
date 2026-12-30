@@ -192,6 +192,14 @@ class MCPServer:
         except ImportError:
             pass
 
+        # Ved's language door (SkilLab-Lingo, optional)
+        try:
+            from ultron.tools.ved_language import VedLanguageTool
+
+            _tool_classes.append(VedLanguageTool)
+        except ImportError:
+            pass
+
         for cls in _tool_classes:
             try:
                 if getattr(cls, "tool_id", None) in {"file_read", "file_write"}:

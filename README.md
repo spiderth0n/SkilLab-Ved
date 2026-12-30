@@ -44,6 +44,16 @@ ved interview               # typed answers
 ved interview --voice       # spoken; needs a microphone
 ```
 
+### The interview and input in the user's language (SkilLab-Lingo, optional)
+
+With `SKILLAB_LANGUAGE_ENGINE=on` and [SkilLab-Lingo](https://github.com/spiderth0n/SkilLab-Lingo) installed (or checked out next to Ved), Ved asks Lingo which language the person uses, in the interview and for voice or text input.
+
+- English, Hindi, Spanish, Tamil and Arabic: the interview runs in that language with Lingo's interview lines, as RAID does, and input goes on through the Router in that language, then Skimmer and P-Delay.
+- Bengali and Hinglish are recognized but not supported yet, and Chinese and other languages are not supported: Polyglot handles them, and Ved says so in a note.
+- Input whose language detection cannot name goes to Lingo's unknown-language handler: it is flagged, a short sample is kept and it is queued for review. Ved does not guess. A short reply such as "yes" or "2" is treated as an answer, not an unknown language.
+
+The same check is on every door: `ved language "<text>"` (add `--interview` for one RAID interview turn, or `--forward` to send it on through the Router), the MCP tool `ved_language`, and HTTP `POST /v1/ved/language`. Without Lingo, or with the switch off, Ved works as before.
+
 ## Pick your mode
 
 | | **Desktop** (native) | **Server / headless** (Docker) |
