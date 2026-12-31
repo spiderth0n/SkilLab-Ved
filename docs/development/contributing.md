@@ -11,15 +11,15 @@ contribute code to Ved.
 
 | Requirement | Version | Notes |
 |---|---|---|
-| Python | 3.10+ | Required |
+| Python | 3.11–3.13 | Required |
 | [uv](https://docs.astral.sh/uv/) | Latest | Package manager |
 | Node.js | 22+ | Only needed for ClaudeCodeAgent and WhatsApp channel |
 
 ### Clone and Install
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 uv sync --extra dev
 ```
 

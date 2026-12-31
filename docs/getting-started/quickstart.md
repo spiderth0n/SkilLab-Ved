@@ -127,8 +127,8 @@ This guide walks through the core workflows of Ved: the browser app, CLI, Python
 The quickest way to experience Ved is the full chat UI running in your browser:
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 ./scripts/quickstart.sh
 ```
 

@@ -7,8 +7,8 @@ Ved includes an OpenAI-compatible API server built on FastAPI and uvicorn. It ex
 The server requires the `[server]` extra (FastAPI + uvicorn):
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 uv sync --extra server
 ```
 

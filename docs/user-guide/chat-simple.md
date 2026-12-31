@@ -14,8 +14,8 @@ ollama pull qwen3.5:4b
 ### 2. Install and initialize Ved
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 uv sync
 ultron init --preset chat-simple --force
 ```

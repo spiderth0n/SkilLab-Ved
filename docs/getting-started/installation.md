@@ -7,6 +7,8 @@ search:
 
 # Installation
 
+This guide documents the SkilLab-Ved V2 source setup. For the upstream one-line installer and its flags, see [Bash installer](install.md); for the quickest start, run `./ved up` as described in the [Ved README](../../README.md#run-it).
+
 Ved runs entirely on your hardware. Choose the interface that fits your workflow.
 
 !!! tip "PC Voice Assistant & Agent-Driven Setup"
@@ -22,8 +24,8 @@ your machine and the frontend connects via `localhost`.
 ### One-command setup
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 ./scripts/quickstart.sh
 ```
 
@@ -42,8 +44,8 @@ If you prefer to run each step yourself:
 === "Step 1: Clone and install"
 
     ```bash
-    git clone https://github.com/codeWithNitish01/OpenUltron.git
-    cd OpenUltron
+    git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+    cd SkilLab-Ved
     uv sync --extra desktop
     uv run maturin develop -m rust/crates/ultron-python/Cargo.toml
     cd frontend && npm install && cd ..
@@ -88,39 +90,20 @@ processing happens on your local machine — the app connects to the backend you
 **Step 1.** Start the backend (same as Browser App):
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 ./scripts/quickstart.sh
 ```
 
-**Step 2.** Download and open the desktop app:
-
-| Platform | Download |
-|----------|----------|
-| macOS (Universal) | [:material-download: **Ved.dmg**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_universal.dmg) |
-| Windows (x64) | [:material-download: **Ved-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x64-setup.exe) |
-| Windows (ARM64) | [:material-download: **Ved-arm64-setup.exe**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_arm64-setup.exe) |
-| Linux (DEB) | [:material-download: **Ved.deb**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.deb) |
-| Linux (RPM) | [:material-download: **Ved.rpm**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_x86_64.rpm) |
-| Linux (AppImage) | [:material-download: **Ved.AppImage**](https://github.com/codeWithNitish01/OpenUltron/releases/latest/download/Ultron_amd64.AppImage) |
+**Step 2.** Download and open the desktop app for your platform. See [Downloads](../downloads.md#download) for the available upstream builds and the macOS Gatekeeper note.
 
 The app connects to `http://localhost:8000` automatically.
-
-!!! warning "macOS: \"app is damaged\""
-    If macOS says the app is damaged, clear the Gatekeeper quarantine flag:
-    ```bash
-    xattr -cr /Applications/Ved.app
-    ```
-    This is normal for open-source apps distributed outside the App Store.
-
-!!! tip "All releases"
-    Browse all versions on the [GitHub Releases](https://github.com/codeWithNitish01/OpenUltron/releases) page.
 
 ### Build from source
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron/frontend
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved/frontend
 npm install
 npm run tauri build
 ```
@@ -137,13 +120,10 @@ programmatically. Every feature is accessible from the terminal.
 ### Install
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 uv sync
-uv run maturin develop -m rust/crates/ultron-python/Cargo.toml
 ```
-
-Requires [Rust](https://rustup.rs/). Use a supported Python 3.11–3.13 interpreter for the native extension.
 
 ### Verify
 
@@ -181,13 +161,10 @@ For programmatic access, the `Ved` class provides a high-level sync API.
 ### Install
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 uv sync
-uv run maturin develop -m rust/crates/ultron-python/Cargo.toml
 ```
-
-Requires [Rust](https://rustup.rs/). Use a supported Python 3.11–3.13 interpreter for the native extension.
 
 ### Quick example
 

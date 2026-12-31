@@ -15,7 +15,7 @@ Create the user and installation directory:
 ```bash
 sudo useradd --system --create-home --home-dir /opt/openjarvis openjarvis
 sudo -u openjarvis python3 -m venv /opt/openjarvis/.venv
-sudo -u openjarvis git clone https://github.com/codeWithNitish01/OpenUltron.git /opt/openjarvis/Ved
+sudo -u openjarvis git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git /opt/openjarvis/Ved
 cd /opt/openjarvis/Ved && sudo -u openjarvis uv sync --extra server
 ```
 

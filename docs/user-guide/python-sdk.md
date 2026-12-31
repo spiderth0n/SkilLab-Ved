@@ -12,8 +12,8 @@ The Ved Python SDK provides a high-level interface for interacting with local in
 ## Installation
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 uv sync
 ```
 

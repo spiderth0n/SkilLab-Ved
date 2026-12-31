@@ -43,8 +43,8 @@ Ved is that stack. It is a framework for local-first personal AI, built around t
     Run the full chat UI locally with one script:
 
     ```bash
-    git clone https://github.com/codeWithNitish01/OpenUltron.git
-    cd OpenUltron
+    git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+    cd SkilLab-Ved
     ./scripts/quickstart.sh
     ```
 
@@ -61,8 +61,8 @@ Ved is that stack. It is a framework for local-first personal AI, built around t
     **Step 1.** Start the backend:
 
     ```bash
-    git clone https://github.com/codeWithNitish01/OpenUltron.git
-    cd OpenUltron
+    git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+    cd SkilLab-Ved
     ./scripts/quickstart.sh
     ```
 

@@ -1,5 +1,8 @@
 # Installation
 
+> **Which Ved do these installers install?** The one-line installers on this page are served by the upstream Open Ultron project.
+> To install **SkilLab-Ved V2**, follow the [Ved README](../../README.md#run-it) or the [Installation guide](installation.md).
+
 ## Platform-specific guides
 
 | Platform | One-liner | Detailed guide |

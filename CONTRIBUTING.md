@@ -50,21 +50,10 @@ To avoid wasted effort, note that PRs in these categories are unlikely to be mer
 
 ## Getting Started
 
-### Prerequisites
-
-| Requirement | Version | Notes |
-|---|---|---|
-| Python | 3.10+ | Required |
-| [uv](https://docs.astral.sh/uv/) | Latest | Package manager |
-| Node.js | 22+ | Only needed for ClaudeCodeAgent and WhatsApp channel |
-
 ### Setup
 
-```bash
-git clone https://github.com/spiderth0n/SkilLab-Ved.git
-cd Ved
-uv sync --extra dev
-```
+Use Python 3.11–3.13 and [uv](https://docs.astral.sh/uv/); Node.js 22+ is needed only for ClaudeCodeAgent and the WhatsApp channel.
+Follow [Development Setup](docs/development/contributing.md#development-setup) to clone `SkilLab-Ved-V2` and run `uv sync --extra dev`.
 
 ### Pre-commit Hooks
 

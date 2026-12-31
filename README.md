@@ -1,5 +1,7 @@
 # Ved
 
+> **V2 documentation** for branch `SkilLab-Ved-V2`. Stable core is `main`; V2 changes reach it only through pull requests. See [SkilLab branches](https://github.com/spiderth0n/SkilLab/blob/SkilLabV2/docs/BRANCHES.md) and [installation on every OS](https://github.com/spiderth0n/SkilLab/blob/SkilLabV2/docs/INSTALL.md).
+
 ### A self-hosted voice AI assistant. Say **"Ved"**, ask anything, get a spoken answer.
 
 Runs on your own machine with a local model (Ollama), or in Docker on a server. Optional free cloud models. Your voice print and data stay with you.
@@ -18,8 +20,8 @@ Runs on your own machine with a local model (Ollama), or in Docker on a server. 
 ## Run it
 
 ```bash
-git clone https://github.com/spiderth0n/SkilLab-Ved.git
-cd Ved
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 ./ved up
 ```
 
@@ -48,11 +50,19 @@ ved interview --voice       # spoken; needs a microphone
 
 With `SKILLAB_LANGUAGE_ENGINE=on` and [SkilLab-Lingo](https://github.com/spiderth0n/SkilLab-Lingo) installed (or checked out next to Ved), Ved asks Lingo which language the person uses, in the interview and for voice or text input.
 
-- English, Hindi, Spanish, Tamil and Arabic: the interview runs in that language with Lingo's interview lines, as RAID does, and input goes on through the Router in that language, then Skimmer and P-Delay.
-- Bengali and Hinglish are recognized but not supported yet, and Chinese and other languages are not supported: Polyglot handles them, and Ved says so in a note.
+- English, Hindi, Spanish, Tamil, Arabic and Bengali: the interview runs in that language with Lingo's interview lines, as RAID does, and input goes on through the Router in that language, then Skimmer and P-Delay.
+- Gujarati, Marathi and other active Lingo packs: voice and text input goes on through the Router in that language. See [SkilLab-Lingo](https://github.com/spiderth0n/SkilLab-Lingo/blob/SkilLab-Lingo-V2/README.md#languages).
+- Hinglish, Chinese and other languages without an active Lingo pack: Polyglot handles them, and Ved says so in a note.
 - Input whose language detection cannot name goes to Lingo's unknown-language handler: it is flagged, a short sample is kept and it is queued for review. Ved does not guess. A short reply such as "yes" or "2" is treated as an answer, not an unknown language.
 
 The same check is on every door: `ved language "<text>"` (add `--interview` for one RAID interview turn, or `--forward` to send it on through the Router), the MCP tool `ved_language`, and HTTP `POST /v1/ved/language`. Without Lingo, or with the switch off, Ved works as before.
+
+## Discovery intake
+
+On V2, [`src/ultron/discovery_intake.py`](src/ultron/discovery_intake.py) provides the five-question conversational intake for the paid
+[discovery package](https://github.com/spiderth0n/SkilLab/blob/SkilLabV2/docs/DISCOVERY-PACKAGE.md). `DiscoveryIntakeSession` asks for opt-in consent and acknowledgement of the privacy notice first,
+then asks why and how the person uses AI, their target goal, their languages and whether to study for 7 or 14 days.
+The resulting data is compatible with the Router's `discovery_study` API.
 
 ## Pick your mode
 

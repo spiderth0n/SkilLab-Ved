@@ -7,8 +7,8 @@ A personalized daily briefing that collects data from your connected services, s
 ### 1. Install and set up Ved
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git
-cd OpenUltron
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git
+cd SkilLab-Ved
 uv sync --extra dev
 ```
 

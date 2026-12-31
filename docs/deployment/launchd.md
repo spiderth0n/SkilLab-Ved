@@ -7,7 +7,7 @@ Ved includes a launchd property list (plist) for running the API server as a bac
 Before installing the service, ensure that Ved is installed and the `ultron` command is available at `/usr/local/bin/ultron`. If you installed via `uv` or `pip` with a different prefix, adjust the path in the plist accordingly.
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenUltron.git && cd OpenUltron && uv sync --extra server
+git clone -b SkilLab-Ved-V2 https://github.com/spiderth0n/SkilLab-Ved.git && cd SkilLab-Ved && uv sync --extra server
 which ultron  # Verify the installation path
 ```
 
