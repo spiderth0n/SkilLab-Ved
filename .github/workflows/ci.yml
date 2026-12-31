@@ -3,9 +3,9 @@ name: CI
 # No secrets are needed: every job runs on the default GITHUB_TOKEN with read-only access.
 on:
   push:
-    branches: [main]
+    branches: [main, SkilLab-Ved-V2]
   pull_request:
-    branches: [main]
+    branches: [main, SkilLab-Ved-V2]
   workflow_dispatch:
 
 concurrency:
