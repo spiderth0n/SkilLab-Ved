@@ -35,5 +35,12 @@ class TestSSRFDisguisedForms:
         assert result is not None  # blocked, not silently allowed
 
     def test_fail_open_override(self, monkeypatch):
+        import socket
+
         monkeypatch.setenv("OPENJARVIS_SSRF_FAIL_OPEN", "1")
+        monkeypatch.setattr(
+            socket,
+            "getaddrinfo",
+            lambda *a, **kw: (_ for _ in ()).throw(socket.gaierror("NXDOMAIN")),
+        )
         assert _check_ssrf_python("http://another-nonexistent-zzz.invalid/") is None

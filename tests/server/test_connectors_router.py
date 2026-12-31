@@ -709,7 +709,9 @@ def test_connect_weather_requires_location(app, tmp_path: Path) -> None:
         _instances.pop("weather", None)
 
 
-def test_connect_news_rss_requires_and_persists_feeds(app, tmp_path: Path) -> None:
+def test_connect_news_rss_requires_and_persists_feeds(
+    app, tmp_path: Path, monkeypatch
+) -> None:
     """A local connector with required setup cannot claim success for ``{}``."""
     from ultron.connectors.news_rss import NewsRSSConnector
     from ultron.server.connectors_router import _instances
@@ -720,6 +722,15 @@ def test_connect_news_rss_requires_and_persists_feeds(app, tmp_path: Path) -> No
     _instances["news_rss"] = instance
     try:
         assert app.post("/v1/connectors/news_rss/connect", json={}).status_code == 400
+        import socket
+
+        monkeypatch.setattr(
+            socket,
+            "getaddrinfo",
+            lambda host, port, *a, **kw: [
+                (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", 443))
+            ],
+        )
         resp = app.post(
             "/v1/connectors/news_rss/connect",
             json={"config": {"feeds": [{"url": "https://example.com/feed.xml"}]}},

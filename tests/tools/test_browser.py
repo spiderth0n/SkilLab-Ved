@@ -60,6 +60,21 @@ def _make_import_error_session():
 
 
 class TestBrowserNavigateTool:
+    @pytest.fixture(autouse=True)
+    def _mock_public_dns(self, monkeypatch):
+        import socket
+
+        real_getaddrinfo = socket.getaddrinfo
+
+        def fake_getaddrinfo(host, port, *args, **kwargs):
+            if host == "example.com":
+                return [
+                    (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", 443))
+                ]
+            return real_getaddrinfo(host, port, *args, **kwargs)
+
+        monkeypatch.setattr(socket, "getaddrinfo", fake_getaddrinfo)
+
     def test_spec_name_and_category(self):
         from ultron.tools.browser import BrowserNavigateTool
 
